@@ -1,0 +1,3 @@
+dotnet publish Test2Mod.csproj    TO publish
+
+.\ModUploader.exe upload -w ThinkerAndThing   To put in steam (from the correct repo)

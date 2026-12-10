@@ -1,0 +1,101 @@
+﻿using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Hooks;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.CardPools;
+using MegaCrit.Sts2.Core.Models.Cards;
+using MegaCrit.Sts2.Core.ValueProps;
+using Test2Mod.Test2ModCode.Character;
+using Test2Mod.Test2ModCode.Powers;
+
+namespace Test2Mod.Test2ModCode.Cards
+{
+
+
+[Pool(typeof(TokenCardPool))]
+    public class Contraption() : ThingCard(1, CardType.Power, CardRarity.Token, TargetType.Self)
+    {
+        protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<EnginePower>()];
+        public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];
+        public bool CreatedThroughTinker;
+        public event Action? Increased;
+        protected override IEnumerable<DynamicVar> CanonicalVars => [new RepeatVar(3)];
+        protected override void OnUpgrade() => this.EnergyCost.UpgradeBy(-1);
+
+        protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+        {
+            await PowerCmd.Apply<EnginePower>(choiceContext, base.Owner.Creature, base.DynamicVars.Repeat.BaseValue, base.Owner.Creature, this);
+        }
+        public void AfterIncrease()
+        {
+            this.Increased?.Invoke();
+        }
+
+        public void AddAmount(decimal amount)
+        {
+            base.DynamicVars.Repeat.BaseValue += amount;
+        }
+        public static void IncreaseContraptionAmount(decimal amount, Player player)
+        {
+            List<Contraption> list = GetContraptions(player, includeExhausted: true).ToList();
+            foreach (Contraption item in list)
+            {
+                item.AddAmount(amount);
+                item.AfterIncrease();
+                //PlayCombatRoomForgeVfx(player, item);
+            }
+
+            //PreviewSovereignBlade(list);
+        }
+
+        public static async Task<IEnumerable<Contraption>> Tinker(decimal amount, Player player, AbstractModel? source)
+        {
+            if (CombatManager.Instance.IsOverOrEnding)
+            {
+                return Array.Empty<Contraption>();
+            }
+
+            List<Contraption> contraptions = GetContraptions(player, includeExhausted: false).ToList();
+            if (contraptions.Count == 0)
+            {
+                Contraption contraption = player.Creature.CombatState.CreateCard<Contraption>(player);
+                contraption.CreatedThroughTinker = true;
+                await CardPileCmd.AddGeneratedCardToCombat(contraption, PileType.Hand, player);
+                contraptions.Add(contraption);
+            }
+
+            IncreaseContraptionAmount(amount, player);
+            //await Hook.AfterForge(player.Creature.CombatState, amount, player, source);???
+            return contraptions;
+        }
+        public static IEnumerable<Contraption> GetContraptions(Player player, bool includeExhausted)
+        {
+            return player.PlayerCombatState.AllCards.Where(delegate (CardModel c)
+            {
+                if (!c.IsDupe)
+                {
+                    if (!includeExhausted)
+                    {
+                        CardPile? pile = c.Pile;
+                        if (pile == null)
+                        {
+                            return true;
+                        }
+
+                        return pile.Type != PileType.Exhaust;
+                    }
+
+                    return true;
+                }
+
+                return false;
+            }).OfType<Contraption>();
+        }
+    }
+}

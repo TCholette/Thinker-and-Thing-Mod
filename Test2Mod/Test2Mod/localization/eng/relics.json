@@ -1,0 +1,10 @@
+{
+  "TEST2MOD-SPARE_BATTERY.description": "Start each combat with {MaxBatteryPower} [gold]Battery Containers[/gold].",
+  "TEST2MOD-SPARE_BATTERY.flavor": "Start each combat with {MaxBatteryPower} [gold]Battery Containers[/gold]",
+  "TEST2MOD-SPARE_BATTERY.title": "Spare Battery",
+
+
+  "TEST2MOD-RAGE_GEM.description": "Deal {ExtraDamage}% more Damage to [gold]Taunted[/gold] enemies",
+  "TEST2MOD-RAGE_GEM.flavor": "Deal {ExtraDamage}% more Damage to [gold]Taunted[/gold] enemies",
+  "TEST2MOD-RAGE_GEM.title": "Rage Gem"
+}

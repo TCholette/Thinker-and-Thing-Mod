@@ -1,0 +1,32 @@
+{
+  "TEST2MOD-THING.aromaPrinciple": "Thing Lore",
+  "TEST2MOD-THING.banter.alive.endTurnPing": "Thing sleepy",
+  "TEST2MOD-THING.banter.dead.endTurnPing": "...",
+  "TEST2MOD-THING.cardsModifierDescription": "Thing cards will now appear in rewards and shops.",
+  "TEST2MOD-THING.cardsModifierTitle": "Thing Cards",
+  "TEST2MOD-THING.description": "A Brutal lab-created atrocity\nServes his master and nothing more",
+  "TEST2MOD-THING.eventDeathPrevention": "Co-op survival line",
+  "TEST2MOD-THING.goldMonologue": "Thing Greedy!",
+  "TEST2MOD-THING.possessiveAdjective": "its",
+  "TEST2MOD-THING.pronounObject": "it",
+  "TEST2MOD-THING.pronounPossessive": "its",
+  "TEST2MOD-THING.pronounSubject": "it",
+  "TEST2MOD-THING.title": "The Thing",
+  "TEST2MOD-THING.titleObject": "The Thing",
+
+
+  "TEST2MOD-THINKER.aromaPrinciple": "Thinker Lore",
+  "TEST2MOD-THINKER.banter.alive.endTurnPing": "Speeeed iiit UP!",
+  "TEST2MOD-THINKER.banter.dead.endTurnPing": "...",
+  "TEST2MOD-THINKER.cardsModifierDescription": "Thinker cards will now appear in rewards and shops.",
+  "TEST2MOD-THINKER.cardsModifierTitle": "Thinker Cards",
+  "TEST2MOD-THINKER.description": "A controversial Doctor that got their medical license revoked\nNow spreads chaos with his creation",
+  "TEST2MOD-THINKER.eventDeathPrevention": "Co-op survival line",
+  "TEST2MOD-THINKER.goldMonologue": "Pay Day!",
+  "TEST2MOD-THINKER.possessiveAdjective": "his",
+  "TEST2MOD-THINKER.pronounObject": "him",
+  "TEST2MOD-THINKER.pronounPossessive": "his",
+  "TEST2MOD-THINKER.pronounSubject": "he",
+  "TEST2MOD-THINKER.title": "The Thinker",
+  "TEST2MOD-THINKER.titleObject": "The Thinker"
+}

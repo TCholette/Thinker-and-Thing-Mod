@@ -1,0 +1,46 @@
+{
+  "TEST2MOD-ZAP_TRAP_POWER.description": "Stun a random enemy at start of turn",
+  "TEST2MOD-ZAP_TRAP_POWER.smartDescription": "Stun a random enemy at start of turn",
+  "TEST2MOD-ZAP_TRAP_POWER.title": "Zap Trap",
+
+  "TEST2MOD-BRUTE_FORM_POWER.description": "All your cards containing \"Defend\" are free",
+  "TEST2MOD-BRUTE_FORM_POWER.smartDescription": "All your cards containing \"Defend\" are free",
+  "TEST2MOD-BRUTE_FORM_POWER.title": "Brute Form",
+
+  "TEST2MOD-RAGE_GEM_POWER.description": "Deal 50% more damage to [gold]Taunted[/gold] enemies.",
+  "TEST2MOD-RAGE_GEM_POWER.smartDescription": "Deal 50% more damage to [gold]Taunted[/gold] enemies.",
+  "TEST2MOD-RAGE_GEM_POWER.title": "Enraged",
+
+
+
+
+
+  "TEST2MOD-GENIUS_FORM_POWER.description": "At the start of your turn, play a random card in your Exhaust Pile",
+  "TEST2MOD-GENIUS_FORM_POWER.smartDescription": "At the start of your turn, play a random card in your Exhaust Pile",
+  "TEST2MOD-GENIUS_FORM_POWER.title": "Genius Form",
+
+  "TEST2MOD-ENGINE_POWER.description": "At the start of your turn, deal {Amount} damage to all enemies and reduces by 1",
+  "TEST2MOD-ENGINE_POWER.smartDescription": "At the start of your turn, deal {Amount} damage to all enemies and reduces by 1",
+  "TEST2MOD-ENGINE_POWER.title": "Engine",
+
+  "TEST2MOD-SHINIES_VISION_POWER.description": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] {Repeat}",
+  "TEST2MOD-SHINIES_VISION_POWER.smartDescription": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] {Repeat}",
+  "TEST2MOD-SHINIES_VISION_POWER.title": "Shinies' Vision",
+
+
+
+
+
+
+  "TEST2MOD-BATTERY_POWER.description": "Battery charge you can use for effects.\nCan store up to your [gold]Battery Container[/gold].\nEach turn, Battery Charge is reduced by 1",
+  "TEST2MOD-BATTERY_POWER.smartDescription": "Battery charge you can use for effects. Can store up to your [gold]Battery Container[/gold]. Each turn, Battery Charge is reduced by 1",
+  "TEST2MOD-BATTERY_POWER.title": "Battery Charge",
+
+  "TEST2MOD-MAX_BATTERY_POWER.description": "Max amount of [gold]Battery Charge[/gold] you can have",
+  "TEST2MOD-MAX_BATTERY_POWER.smartDescription": "Max amount of [gold]Battery Charge[/gold] you can have",
+  "TEST2MOD-MAX_BATTERY_POWER.title": "Battery Containers",
+
+  "TEST2MOD-TAUNT_POWER.description": "Increases this enemy's damage by 25%",
+  "TEST2MOD-TAUNT_POWER.smartDescription": "Increases this enemy's damage by 25%",
+  "TEST2MOD-TAUNT_POWER.title": "Taunt"
+}

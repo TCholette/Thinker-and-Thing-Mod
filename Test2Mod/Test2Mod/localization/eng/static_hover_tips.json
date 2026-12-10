@@ -1,0 +1,10 @@
+{
+  "TEST2MOD-REQUIRE_CHARGE.description": "One of your allies (or the target) must have at least {ChargeRequired} [gold]Battery Charge[/gold].",
+  "TEST2MOD-REQUIRE_CHARGE.title": "Charge Requirement",
+
+  "TEST2MOD-CHARGE_COST_TARGET.description": "The target loses {ChargeCost} [gold]Battery Charge[/gold].",
+  "TEST2MOD-CHARGE_COST_TARGET.title": "Drain Charge",
+
+  "TEST2MOD-TINKER.description": "If you don't have a [gold]Contraption[/gold], create one in your hand. Give your [gold]Contraption[/gold] +{ContraptionAmount}.",
+  "TEST2MOD-TINKER.title": "Tinker"
+}

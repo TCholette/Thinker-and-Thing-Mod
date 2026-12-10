@@ -1,0 +1,145 @@
+{
+  "TEST2MOD-STRIKE_THING.description": "Deal {Damage:diff()} damage.",
+  "TEST2MOD-STRIKE_THING.title": "Strike",
+
+  "TEST2MOD-CHARGED_STRIKE.description": "Deal {CalculatedDamage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage for each [gold]Battery[/gold] your most charged ally has.",
+  "TEST2MOD-CHARGED_STRIKE.title": "Charged Strike",
+
+  "TEST2MOD-FIST_FIGHT.description": "Deal {Damage:diff()} damage. Gain {StrengthPower:diff()} [gold]Strength[/gold] this turn for each [gold]Taunt[/gold] on the enemy.",
+  "TEST2MOD-FIST_FIGHT.title": "Fist Fight",
+
+  "TEST2MOD-CLOBBER.description": "Deal {Damage:diff()} damage. At {DamageRequirement:diff()} or more, hits {Repeat:diff()} times.",
+  "TEST2MOD-CLOBBER.title": "Clobber",
+
+  "TEST2MOD-OUTBURST.description": "If an ally has [gold]Max Battery[/gold], Deal {Damage} damage to ALL enemies.",
+  "TEST2MOD-OUTBURST.title": "Outburst",
+
+  "TEST2MOD-MORPHING_PUNCH.description": "Deal {Damage} damage twice. If this kills an enemy, gain {Stretch} [gold]stretch[/gold].",
+  "TEST2MOD-MORPHING_PUNCH.title": "Enhance Reflexes",
+
+
+
+  "TEST2MOD-DEFEND_THING.description": "Gain {Block:diff()} [gold]Block[/gold]",
+  "TEST2MOD-DEFEND_THING.title": "Defend",
+
+  "TEST2MOD-SALVAGE.description": "Gain {Block:diff()} [gold]Block[/gold]\nAdd {Cards:diff()} [gold]Scrap[/gold] to your allies' hand",
+  "TEST2MOD-SALVAGE.title": "Salvage",
+
+  "TEST2MOD-DEFEND_THEM.description": "Give an ally {Block:diff()} [gold]Block[/gold]. They [gold]Drain[/gold] {ChargeCost}",
+  "TEST2MOD-DEFEND_THEM.title": "Defend Them",
+
+  "TEST2MOD-SPOON_FEED.description": "Give an ally {Energy:energyIcons()}. Add {Cards:diff()} [gold]Scrap[/gold] to their hand",
+  "TEST2MOD-SPOON_FEED.title": "Spoon Feed",
+
+  "TEST2MOD-POWER_NAP.description": "Drain {BatteryPower} [gold]Charge[/gold]. Gain {Energy:energyIcons()}",
+  "TEST2MOD-POWER_NAP.title": "Power Nap",
+
+  "TEST2MOD-STATIC_SKIN.description": "Requires {BatteryPower} [gold]Charge[/gold]. Gain {Block} [gold]Block[/gold].",
+  "TEST2MOD-STATIC_SKIN.title": "Static Skin",
+
+  "TEST2MOD-FORTIFY.description": "Add {Cards} [gold]Defendest[/gold] in your hand",
+  "TEST2MOD-FORTIFY.title": "Fortify",
+
+  "TEST2MOD-SELF_PRESERVATION.description": "Requires 1 [gold]Charge[/gold]. [gold]Drain[/gold] all allies completely and gain {Block} [gold]block[/gold].",
+  "TEST2MOD-SELF_PRESERVATION.title": "Self Preservation",
+
+
+
+  "TEST2MOD-ZAP_TRAP.description": "At the start of your turn, Stun a random enemy",
+  "TEST2MOD-ZAP_TRAP.title": "Zap Trap",
+
+  "TEST2MOD-BRUTE_FORM.description": "All your cards containing \"Defend\" gain Swift 1 and are free to play this combat.",
+  "TEST2MOD-BRUTE_FORM.title": "Brute Form",
+
+  "TEST2MOD-SHINIES_VISION.description": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] 1.{IfUpgraded:show:\nAdd {Cards} [gold]Scrap[/gold] an ally's hand.|}",
+  "TEST2MOD-SHINIES_VISION.title": "Shinies' Vision",
+
+  "TEST2MOD-ROCK_OF_WONDER.description": "At the start of your turn, transform a card in your hand into a [gold]Defend[/gold], [gold]Ultimate Defend[/gold] or [gold]Defendest[/gold].",
+  "TEST2MOD-ROCK_OF_WONDER.title": "Rock of Wonder",
+
+  "TEST2MOD-STONE_COLD.description": "Gain an additional {Block} [gold]Block[/gold] from Defend cards. Add an [gold]Ultimate Defend[/gold] to your hand.",
+  "TEST2MOD-STONE_COLD.title": "Stone Cold",
+
+
+
+
+
+
+
+
+
+
+  "TEST2MOD-STRIKE_THINKER.description": "Deal {Damage:diff()} damage.",
+  "TEST2MOD-STRIKE_THINKER.title": "Strike",
+
+  "TEST2MOD-BATTERY_PUNCH.description": "Deal {Damage:diff()} damage.\n[gold]Charge[/gold] {BatteryPower:diff()}.",
+  "TEST2MOD-BATTERY_PUNCH.title": "Battery Punch",
+
+  "TEST2MOD-ANNOY.description": "Deal {Damage:diff()} Damage.\nApply {TauntPower:diff()} [gold]Taunt[/gold].\nApply {VulnerablePower:diff()} [gold]Vulnerable[/gold]",
+  "TEST2MOD-ANNOY.title": "Annoy",
+
+  "TEST2MOD-GEAR_PUNCH.description": "Deal {Damage:diff()} damage. [gold]Tinker[/gold] {Repeat:diff()}.",
+  "TEST2MOD-GEAR_PUNCH.title": "Gear Punch",
+
+  "TEST2MOD-DRONE_STRIKE.description": "Deal {Damage:diff()} damage. [gold]Trigger your Engine[/gold] {IfUpgraded:show:twice|}.",
+  "TEST2MOD-DRONE_STRIKE.title": "Drone Strike",
+
+  "TEST2MOD-DRAIN_OUT.description": "Deal {Damage} damage. If this kills an enemy, [gold]Charge[/gold] {BatteryPower}.",
+  "TEST2MOD-DRAIN_OUT.title": "Drain Out",
+
+
+
+  "TEST2MOD-DEFEND_THINKER.description": "Gain {Block:diff()} [gold]Block[/gold]",
+  "TEST2MOD-DEFEND_THINKER.title": "Defend",
+
+  "TEST2MOD-EXPERIMENT.description": "Exhaust {Cards:diff()} [gold]Scraps[/gold].\nCharge {BatteryPower:diff()} for each [gold]Scrap[/gold] exhausted",
+  "TEST2MOD-EXPERIMENT.title": "Experiment",
+
+  "TEST2MOD-SURGE.description": "[gold]Charge[/gold] all your [gold]Battery Containers[/gold]",
+  "TEST2MOD-SURGE.title": "Surge",
+
+  "TEST2MOD-HIDE_AND_SEEK.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {TauntPower:diff()} [gold]Taunt[/gold].",
+  "TEST2MOD-HIDE_AND_SEEK.title": "Hide and Seek",
+
+  "TEST2MOD-SYSTEMS_ONLINE.description": "Trigger your [gold]Engine[/gold] for each [gold]Battery[/gold] you have.",
+  "TEST2MOD-SYSTEMS_ONLINE.title": "Systems Online",
+
+  "TEST2MOD-MOLD_MACHINE.description": "Gain {Block} Block. [gold]Tinker[/gold] {TinkerAmount}.",
+  "TEST2MOD-MOLD_MACHINE.title": "Mold Machine",
+
+  "TEST2MOD-POWER_ARMOR.description": "Gain {Block} [gold]Block[/gold]. [gold]Charge[/gold] {BatteryPower}.",
+  "TEST2MOD-POWER_ARMOR.title": "Power Armor",
+
+  "TEST2MOD-OVERTIME.description": "Tinker {X} times.",
+  "TEST2MOD-OVERTIME.title": "Overtime",
+
+
+
+  "TEST2MOD-GENIUS_FORM.description": "At the start of your turn, play a random card in your Exhaust Pile",
+  "TEST2MOD-GENIUS_FORM.title": "Genius Form",
+
+  "TEST2MOD-EXTRA_JUICE.description": "Increase your [gold]Battery Containers[/gold] by {MaxBatteryPower:diff()}.",
+  "TEST2MOD-EXTRA_JUICE.title": "Extra Juice",
+
+  "TEST2MOD-MAXIMUM_SPED.description": "[gold]Tinker[/gold] {Repeat} each turn.",
+  "TEST2MOD-MAXIMUM_SPED.title": "Maxium Speed",
+
+  "TEST2MOD-ELECTRIC_ENGINE.description": "Whenever you [gold]Tinker[/gold], [gold]Charge[/gold] {BatteryPower}.",
+  "TEST2MOD-ELECTRIC_ENGINE.title": "Electric Engine",
+
+
+
+
+  "TEST2MOD-SCRAP.description": "When exhausted, gain {Energy:energyIcons()} and draw 1 card.",
+  "TEST2MOD-SCRAP.title": "Scrap",
+
+  "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!",
+  "TEST2MOD-CONTRAPTION.title": "Contraption",
+
+
+
+
+
+  "TEST2MOD-OP_CARD.description": "Deal {Damage:diff()} Damage\nGain {Block:diff()} [gold]Block[/gold].\nCreate 10 Shivs in your hand.\nFor each card in your entire deck, exhaust it and upgrade this.",
+  "TEST2MOD-OP_CARD.title": "Wah Strike Cho Defend Ki OpCard"
+}

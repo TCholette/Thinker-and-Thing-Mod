@@ -1,0 +1,15 @@
+{
+
+  "TEST2MOD-THING.titleObject": "The Thing",
+  "THE_ARCHITECT.talk.TEST2MOD-THING.0-0r.char": "Fix Thing!",
+  "THE_ARCHITECT.talk.TEST2MOD-THING.0-0r.next": "Continue",
+  "THE_ARCHITECT.talk.TEST2MOD-THING.0-1r.ancient": "There's nothing to fix!",
+  "THE_ARCHITECT.talk.TEST2MOD-THING.0-attack": "Both",
+
+
+  "TEST2MOD-THINKER.titleObject": "The Thinker",
+  "THE_ARCHITECT.talk.TEST2MOD-THINKER.0-0r.char": "Give me back my medical license!",
+  "THE_ARCHITECT.talk.TEST2MOD-THINKER.0-0r.next": "Continue",
+  "THE_ARCHITECT.talk.TEST2MOD-THINKER.0-1r.ancient": "Eh.. don't feel like it",
+  "THE_ARCHITECT.talk.TEST2MOD-THINKER.0-attack": "Both"
+}

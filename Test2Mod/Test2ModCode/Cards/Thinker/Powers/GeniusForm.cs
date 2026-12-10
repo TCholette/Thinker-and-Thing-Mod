@@ -1,0 +1,30 @@
+﻿using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Cards;
+using MegaCrit.Sts2.Core.Models.Enchantments;
+using MegaCrit.Sts2.Core.Nodes.Cards;
+using Test2Mod.Test2ModCode.Character;
+using Test2Mod.Test2ModCode.Powers;
+
+namespace Test2Mod.Test2ModCode.Cards
+{
+[Pool(typeof(ThinkerCardPool))]
+    public class GeniusForm() : ThingCard(3, CardType.Power, CardRarity.Rare, TargetType.Self)
+    {
+        public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+        protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+        {
+            await CreatureCmd.TriggerAnim(base.Owner.Creature, "PowerUp", base.Owner.Character.PowerUpAnimDelay);
+
+            await PowerCmd.Apply<GeniusFormPower>(choiceContext, base.Owner.Creature, 1, cardPlay.Target, this);
+        }
+
+        protected override void OnUpgrade()
+        {
+            RemoveKeyword(CardKeyword.Ethereal);
+        }
+    }
+}
