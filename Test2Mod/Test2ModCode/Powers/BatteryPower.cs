@@ -39,11 +39,6 @@ namespace Test2Mod.Test2ModCode.Powers
                 {
                     await PowerCmd.Decrement(this);
                     decimal amount = base.Owner.GetPowerAmount<BatteryPower>();
-                    if(amount > 0 && amount < _lowestNonZeroBatteryCurrent.amount) {
-                        _lowestNonZeroBatteryCurrent = new (base.Owner, amount);
-                    } else if(amount < base.Owner.GetPowerAmount<MaxBatteryPower>() && amount > _highestBatteryCurrent.Item2) {
-                        _highestBatteryCurrent = new (base.Owner, amount);
-                    }
                 }
                 else
                 {
@@ -53,15 +48,40 @@ namespace Test2Mod.Test2ModCode.Powers
         }
         public override async Task AfterPowerAmountChanged(PlayerChoiceContext choiceContext, PowerModel power, decimal amount, Creature? applier, CardModel? cardSource)
         {
-            if (base.Owner.GetPowerAmount<MaxBatteryPower>() == 0) {
-                await PowerCmd.Apply<MaxBatteryPower>(choiceContext, base.Owner, 1, base.Owner, null);
+            if (amount > 0)
+            {
+                if (base.Owner.GetPowerAmount<MaxBatteryPower>() == 0)
+                {
+                    await PowerCmd.Apply<MaxBatteryPower>(choiceContext, base.Owner, 1, base.Owner, null);
+                }
+                else if (base.Amount > base.Owner.GetPowerAmount<MaxBatteryPower>())
+                {
+                    decimal chargeAmount = base.Owner.GetPowerAmount<MaxBatteryPower>();
+                    power.SetAmount((int)chargeAmount);
+                }
+
+
+                if (base.Amount > _highestBatteryCurrent.amount)
+                {
+                    _highestBatteryCurrent = new(base.Owner, base.Owner.GetPowerAmount<BatteryPower>());
+                }
             }
-            else if (base.Amount > base.Owner.GetPowerAmount<MaxBatteryPower>()) {
-                decimal chargeAmount = base.Owner.GetPowerAmount<MaxBatteryPower>();
-                power.SetAmount((int)chargeAmount);
-            }
-            if (base.Amount > _highestBatteryCurrent.amount) {
-                _highestBatteryCurrent = new(base.Owner, base.Owner.GetPowerAmount<MaxBatteryPower>());
+
+
+            if (amount < 0)
+            {
+                if (base.Amount <= 0)
+                {
+                    _lowestNonZeroBatteryCurrent = new(null, 0);
+                }
+                else if (base.Amount < _lowestNonZeroBatteryCurrent.amount)
+                {
+                    _lowestNonZeroBatteryCurrent = new(base.Owner, amount);
+                }
+                if (base.Owner == _highestBatteryCurrent.crature)
+                {
+                    _highestBatteryCurrent.amount--;
+                }
             }
         }
     }
