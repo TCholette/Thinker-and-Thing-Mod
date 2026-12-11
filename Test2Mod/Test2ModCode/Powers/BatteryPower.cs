@@ -12,12 +12,16 @@ using MegaCrit.Sts2.Core.Models.Badges;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.ValueProps;
+using System;
 using Test2Mod.Test2ModCode.Extensions;
 
 namespace Test2Mod.Test2ModCode.Powers
 {
-public class BatteryPower : CustomPowerModel
-    {
+    public class BatteryPower : CustomPowerModel {
+        private static (Creature? crature, decimal amount) _highestBatteryCurrent = new(null, 0);
+        public static (Creature? crature, decimal amount) HighestBatteryCurrent { get { return _highestBatteryCurrent; } }
+        private static (Creature? crature, decimal amount) _lowestNonZeroBatteryCurrent = new(null, 1000);
+        public static (Creature? crature, decimal amount) LowestBatteryCurrent { get { return _lowestNonZeroBatteryCurrent; } }
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<MaxBatteryPower>()];
         public override string CustomPackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PowerImagePath();
         public override string CustomBigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigPowerImagePath();
@@ -34,6 +38,12 @@ public class BatteryPower : CustomPowerModel
                 if (base.Owner.IsAlive)
                 {
                     await PowerCmd.Decrement(this);
+                    decimal amount = base.Owner.GetPowerAmount<BatteryPower>();
+                    if(amount > 0 && amount < _lowestNonZeroBatteryCurrent.amount) {
+                        _lowestNonZeroBatteryCurrent = new (base.Owner, amount);
+                    } else if(amount < base.Owner.GetPowerAmount<MaxBatteryPower>() && amount > _highestBatteryCurrent.Item2) {
+                        _highestBatteryCurrent = new (base.Owner, amount);
+                    }
                 }
                 else
                 {
@@ -43,12 +53,15 @@ public class BatteryPower : CustomPowerModel
         }
         public override async Task AfterPowerAmountChanged(PlayerChoiceContext choiceContext, PowerModel power, decimal amount, Creature? applier, CardModel? cardSource)
         {
-            if (base.Owner.GetPowerAmount<MaxBatteryPower>() == 0)
-            {
+            if (base.Owner.GetPowerAmount<MaxBatteryPower>() == 0) {
                 await PowerCmd.Apply<MaxBatteryPower>(choiceContext, base.Owner, 1, base.Owner, null);
-            } else if(base.Owner.GetPowerAmount<BatteryPower>() > base.Owner.GetPowerAmount<MaxBatteryPower>())
-            {
-                power.SetAmount(base.Owner.GetPowerAmount<MaxBatteryPower>());
+            }
+            else if (base.Amount > base.Owner.GetPowerAmount<MaxBatteryPower>()) {
+                decimal chargeAmount = base.Owner.GetPowerAmount<MaxBatteryPower>();
+                power.SetAmount((int)chargeAmount);
+            }
+            if (base.Amount > _highestBatteryCurrent.amount) {
+                _highestBatteryCurrent = new(base.Owner, base.Owner.GetPowerAmount<MaxBatteryPower>());
             }
         }
     }

@@ -6,6 +6,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
 using System;
 using System.Collections.Generic;
@@ -31,6 +32,7 @@ namespace Test2Mod.Test2ModCode.Cards
         {
             decimal amount = base.Owner.Creature.GetPowerAmount<MaxBatteryPower>() - base.Owner.Creature.GetPowerAmount<BatteryPower>();
             await PowerCmd.Apply<BatteryPower>(choiceContext, base.Owner.Creature, amount, base.Owner.Creature, this);
+
         }
     }
 }
