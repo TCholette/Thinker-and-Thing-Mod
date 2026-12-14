@@ -2,6 +2,7 @@
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
@@ -20,12 +21,17 @@ namespace Test2Mod.Test2ModCode.Cards
         protected override HashSet<CardTag> CanonicalTags => [CardTag.Defend];
         public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
         protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(10, ValueProp.Move)];
-        protected override void OnUpgrade() => this.DynamicVars.Cards.UpgradeValueBy(4);
+        protected override void OnUpgrade() => this.DynamicVars.Block.UpgradeValueBy(4);
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
-            ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
-            await CreatureCmd.GainBlock(cardPlay.Target, base.DynamicVars.Block, cardPlay);
+            IEnumerable<Creature> enumerable = from c in base.CombatState.GetTeammatesOf(base.Owner.Creature)
+                                               where c != null && c.IsAlive && c.IsPlayer
+                                               select c;
+            foreach (Creature item in enumerable)
+            {
+                await CreatureCmd.GainBlock(item, base.DynamicVars.Block, cardPlay);
+            }
         }
 
         public static IEnumerable<Defendest> Create(Player owner, int amount, ICombatState combatState)

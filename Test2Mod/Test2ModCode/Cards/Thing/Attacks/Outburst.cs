@@ -23,11 +23,11 @@ namespace Test2Mod.Test2ModCode.Cards
 [Pool(typeof(ThingCardPool))]
     public class Outburst() : ThingCard(1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
     {
+        protected override bool ShouldGlowRedInternal => BatteryPower.HighestBatteryCurrent.amount < BatteryPower.HighestBatteryCurrent.crature.GetPower<MaxBatteryPower>().Amount;
+        protected override bool ShouldGlowGoldInternal => BatteryPower.HighestBatteryCurrent.amount >= BatteryPower.HighestBatteryCurrent.crature.GetPower<MaxBatteryPower>().Amount;
         protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(26, ValueProp.Move)];
 
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<BatteryPower>(), HoverTipFactory.FromPower<MaxBatteryPower>()];
-
-        protected override bool ShouldGlowRedInternal => false;
 
         protected override void OnUpgrade() => this.DynamicVars.Damage.UpgradeValueBy(4);
 

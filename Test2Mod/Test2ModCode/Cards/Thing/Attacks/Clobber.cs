@@ -42,7 +42,7 @@ namespace Test2Mod.Test2ModCode.Cards
             await CreatureCmd.TriggerAnim(base.Owner.Creature, "Attack", base.Owner.Character.AttackAnimDelay);
             await using AttackContext attackContext = await AttackCommand.CreateContextAsync(base.CombatState, choiceContext, cardPlay);
 
-            IEnumerable<DamageResult> enumerable = await CreatureCmd.Damage(choiceContext, base.CombatState?.HittableEnemies, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
+            IEnumerable<DamageResult> enumerable = await CreatureCmd.Damage(choiceContext, cardPlay.Target, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
             attackContext.AddHit(enumerable);
             int sum = 0;
             foreach (DamageResult item in enumerable)
@@ -51,7 +51,7 @@ namespace Test2Mod.Test2ModCode.Cards
             }
             if (sum > base.DynamicVars["DamageRequirement"].BaseValue)
             {
-                await CreatureCmd.Damage(choiceContext, base.CombatState?.HittableEnemies, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
+                await CreatureCmd.Damage(choiceContext, cardPlay.Target, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
             }
         }
     }
