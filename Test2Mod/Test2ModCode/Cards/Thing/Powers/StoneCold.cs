@@ -1,6 +1,8 @@
 ﻿using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -24,6 +26,11 @@ namespace Test2Mod.Test2ModCode.Cards
         {
             await CreatureCmd.TriggerAnim(base.Owner.Creature, "PowerUp", base.Owner.Character.PowerUpAnimDelay);
             await PowerCmd.Apply<FastenPower>(choiceContext, base.Owner.Creature, base.DynamicVars.Block.BaseValue, cardPlay.Target, this);
+
+
+            List<CardModel> ultimateDefend = new();
+            ultimateDefend.Add(base.Owner.Creature.CombatState.CreateCard<UltimateDefend>(base.Owner));
+            await CardPileCmd.AddGeneratedCardsToCombat(ultimateDefend, PileType.Hand, base.Owner);
         }
 
         protected override void OnUpgrade()

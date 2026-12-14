@@ -28,7 +28,6 @@ namespace Test2Mod.Test2ModCode.Cards
     {
         protected override bool ShouldGlowRedInternal => BatteryPower.HighestBatteryCurrent.amount < base.DynamicVars["DrainAmount"].BaseValue;
         protected override bool ShouldGlowGoldInternal => BatteryPower.HighestBatteryCurrent.amount >= base.DynamicVars["DrainAmount"].BaseValue;
-        protected override HashSet<CardTag> CanonicalTags => [CardTag.Defend];
         protected override IEnumerable<DynamicVar> CanonicalVars => [
             new EnergyVar(2),
             new DynamicVar("DrainAmount", 1).WithTooltip("TEST2MOD-DRAIN_TARGET")
@@ -46,7 +45,7 @@ namespace Test2Mod.Test2ModCode.Cards
 
                 await PlayerCmd.GainEnergy(base.DynamicVars.Energy.IntValue, base.Owner);
 
-                await PowerCmd.Apply<BatteryPower>(choiceContext, cardPlay.Target, -base.DynamicVars["ChargeCost"].BaseValue, base.Owner.Creature, this);
+                await PowerCmd.Apply<BatteryPower>(choiceContext, cardPlay.Target, -base.DynamicVars["DrainAmount"].BaseValue, base.Owner.Creature, this);
             }
         }
     }
