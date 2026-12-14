@@ -24,11 +24,11 @@ namespace Test2Mod.Test2ModCode.Cards
 {
 [Pool(typeof(ThingCardPool))]
 
-    public class DefendThem() : ThingCard(0, CardType.Skill, CardRarity.Common, TargetType.AnyAlly)
+    public class DefendThem() : ThingCard(0, CardType.Skill, CardRarity.Basic, TargetType.AnyAlly)
     {
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [/*HoverTipFactory.Static(DefendThem.RequireCharge), */HoverTipFactory.FromPower<BatteryPower>()];
-        protected override bool ShouldGlowRedInternal => BatteryPower.HighestBatteryCurrent.amount < base.DynamicVars["ChargeCost"].BaseValue;
-        protected override bool ShouldGlowGoldInternal => BatteryPower.HighestBatteryCurrent.amount >= base.DynamicVars["ChargeCost"].BaseValue;
+        protected override bool ShouldGlowRedInternal => BatteryPower.HighestBatteryCurrent.amount < base.DynamicVars["DrainAmount"].BaseValue;
+        protected override bool ShouldGlowGoldInternal => BatteryPower.HighestBatteryCurrent.amount >= base.DynamicVars["DrainAmount"].BaseValue;
         protected override HashSet<CardTag> CanonicalTags => [CardTag.Defend];
         protected override IEnumerable<DynamicVar> CanonicalVars => [
             new BlockVar(6, ValueProp.Move),
@@ -40,11 +40,11 @@ namespace Test2Mod.Test2ModCode.Cards
         {
             ArgumentNullException.ThrowIfNull(cardPlay.Target);
 
-            if (cardPlay.Target.GetPowerAmount<BatteryPower>() >= base.DynamicVars["ChargeCost"].BaseValue)
+            if (cardPlay.Target.GetPowerAmount<BatteryPower>() >= base.DynamicVars["DrainAmount"].BaseValue)
             {
                 await CreatureCmd.GainBlock(cardPlay.Target, base.DynamicVars.Block, cardPlay);
                 //await CardPileCmd.Draw(choiceContext, Owner);
-                await PowerCmd.Apply<BatteryPower>(choiceContext, cardPlay.Target, -base.DynamicVars["ChargeCost"].BaseValue, base.Owner.Creature, this);
+                await PowerCmd.Apply<BatteryPower>(choiceContext, cardPlay.Target, -base.DynamicVars["DrainAmount"].BaseValue, base.Owner.Creature, this);
             }
         }
     }
