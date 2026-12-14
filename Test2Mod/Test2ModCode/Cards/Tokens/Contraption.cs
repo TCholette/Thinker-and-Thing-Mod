@@ -76,8 +76,9 @@ namespace Test2Mod.Test2ModCode.Cards
             //await Hook.AfterForge(player.Creature.CombatState, amount, player, source);???
 
 
+            IReadOnlyList<PowerModel> allPowers = player.Creature.Powers;
             //Test for Electric Engine, might not work.
-            foreach (PowerModel power in player.Creature.Powers)
+            foreach (PowerModel power in allPowers)
             {
                 if (power is ThinkerPower thinkerPower)
                 {
