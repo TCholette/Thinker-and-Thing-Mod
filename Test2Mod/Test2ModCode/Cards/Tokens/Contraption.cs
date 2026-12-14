@@ -13,6 +13,7 @@ using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
 using Test2Mod.Test2ModCode.Character;
 using Test2Mod.Test2ModCode.Powers;
+using Test2Mod.Test2MThingCodeodCode.Powers;
 
 namespace Test2Mod.Test2ModCode.Cards
 {
@@ -24,7 +25,7 @@ namespace Test2Mod.Test2ModCode.Cards
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<EnginePower>()];
         public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];
         public bool CreatedThroughTinker;
-        public event Action? Increased;
+        public event Action? OnTinker;
         protected override IEnumerable<DynamicVar> CanonicalVars => [new RepeatVar(3)];
         protected override void OnUpgrade() => this.EnergyCost.UpgradeBy(-1);
 
@@ -32,9 +33,10 @@ namespace Test2Mod.Test2ModCode.Cards
         {
             await PowerCmd.Apply<EnginePower>(choiceContext, base.Owner.Creature, base.DynamicVars.Repeat.BaseValue, base.Owner.Creature, this);
         }
-        public void AfterIncrease()
+
+        public void AfterTinker()
         {
-            this.Increased?.Invoke();
+            this.OnTinker?.Invoke();
         }
 
         public void AddAmount(decimal amount)
@@ -47,7 +49,7 @@ namespace Test2Mod.Test2ModCode.Cards
             foreach (Contraption item in list)
             {
                 item.AddAmount(amount);
-                item.AfterIncrease();
+                item.AfterTinker();
                 //PlayCombatRoomForgeVfx(player, item);
             }
 
@@ -72,6 +74,17 @@ namespace Test2Mod.Test2ModCode.Cards
 
             IncreaseContraptionAmount(amount, player);
             //await Hook.AfterForge(player.Creature.CombatState, amount, player, source);???
+
+
+            //Test for Electric Engine, might not work.
+            foreach (PowerModel power in player.Creature.Powers)
+            {
+                if (power is ThinkerPower thinkerPower)
+                {
+                    await thinkerPower.AfterTinker();
+                }
+            }
+
             return contraptions;
         }
         public static IEnumerable<Contraption> GetContraptions(Player player, bool includeExhausted)

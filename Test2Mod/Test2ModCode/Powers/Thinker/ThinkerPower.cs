@@ -28,5 +28,8 @@ namespace Test2Mod.Test2MThingCodeodCode.Powers
         /// Single, but you're suggested to use Single as it is more explicit about how it will work.
         /// </summary>
         public abstract override PowerStackType StackType { get; }
+
+
+        public virtual async Task AfterTinker() { }
     }
 }

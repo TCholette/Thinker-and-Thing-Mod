@@ -11,6 +11,10 @@
   "TEST2MOD-RAGE_GEM_POWER.smartDescription": "Deal 50% more damage to [gold]Taunted[/gold] enemies.",
   "TEST2MOD-RAGE_GEM_POWER.title": "Enraged",
 
+  "TEST2MOD-SHINIES_VISION_POWER.description": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] {Repeat}",
+  "TEST2MOD-SHINIES_VISION_POWER.smartDescription": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] {Repeat}",
+  "TEST2MOD-SHINIES_VISION_POWER.title": "Shinies' Vision",
+
   "TEST2MOD-ROCK_OF_WONDER_POWER.description": "At the start of your turn, transform a card in your hand into [gold]Defend -> Ultimate Defend -> Defendest[/gold].",
   "TEST2MOD-ROCK_OF_WONDER_POWER.smartDescription": "At the start of your turn, transform a card in your hand into [gold]Defend -> Ultimate Defend -> Defendest[/gold].",
   "TEST2MOD-ROCK_OF_WONDER_POWER.title": "Wondrous",
@@ -30,11 +34,13 @@
   "TEST2MOD-ENGINE_POWER.smartDescription": "At the start of your turn, deal {Amount} damage to all enemies and reduces by 1",
   "TEST2MOD-ENGINE_POWER.title": "Engine",
 
-  "TEST2MOD-SHINIES_VISION_POWER.description": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] {Repeat}",
-  "TEST2MOD-SHINIES_VISION_POWER.smartDescription": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] {Repeat}",
-  "TEST2MOD-SHINIES_VISION_POWER.title": "Shinies' Vision",
+  "TEST2MOD-MAXIMUM_SPEED_POWER.description": "Tinker {Amount} each turn.",
+  "TEST2MOD-MAXIMUM_SPEED_POWER.smartDescription": "Tinker {Amount} each turn.",
+  "TEST2MOD-MAXIMUM_SPEED_POWER.title": "Maximum Speed!",
 
-
+  "TEST2MOD-ELECTRIC_ENGINE_POWER.description": "Whenever you Tinker, Charge {Amount}.",
+  "TEST2MOD-ELECTRIC_ENGINE_POWER.smartDescription": "Whenever you Tinker, Charge {Amount}.",
+  "TEST2MOD-ELECTRIC_ENGINE_POWER.title": "Electric Engine",
 
 
 

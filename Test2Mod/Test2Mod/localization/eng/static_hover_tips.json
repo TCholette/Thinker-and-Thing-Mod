@@ -5,6 +5,6 @@
   "TEST2MOD-DRAIN_TARGET.description": "The target loses {DrainAmount} [gold]Battery Charge[/gold].",
   "TEST2MOD-DRAIN_TARGET.title": "Drain",
 
-  "TEST2MOD-TINKER.description": "If you don't have a [gold]Contraption[/gold], create one in your hand. Give your [gold]Contraption[/gold] +{ContraptionAmount}.",
+  "TEST2MOD-TINKER.description": "If you don't have a [gold]Contraption[/gold], create one in your hand. Increase your [gold]Contraption[/gold].",
   "TEST2MOD-TINKER.title": "Tinker"
 }

@@ -22,12 +22,12 @@ namespace Test2Mod.Test2ModCode.Cards
     {
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Contraption>(),];
         protected override IEnumerable<DynamicVar> CanonicalVars => [
-            new DamageVar(4, ValueProp.Move),
-            new RepeatVar(2).WithTooltip("TEST2MOD-TINKER")
+            new DamageVar(6, ValueProp.Move),
+            new DynamicVar("TinkerAmount", 2).WithTooltip("TEST2MOD-TINKER")
         ];
         protected override void OnUpgrade() {
-            this.DynamicVars.Damage.UpgradeValueBy(2);
-            this.DynamicVars.Repeat.UpgradeValueBy(1);
+            this.DynamicVars.Damage.UpgradeValueBy(3);
+            this.DynamicVars["TinkerAmount"].UpgradeValueBy(1);
         }
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -39,7 +39,7 @@ namespace Test2Mod.Test2ModCode.Cards
                 .Targeting(cardPlay.Target)
                 .WithHitFx(VfxCmd.slashPath)
                 .Execute(choiceContext);
-            await Contraption.Tinker(base.DynamicVars.Repeat.BaseValue, base.Owner, this);
+            await Contraption.Tinker(base.DynamicVars["TinkerAmount"].BaseValue, base.Owner, this);
         }
     }
 }
