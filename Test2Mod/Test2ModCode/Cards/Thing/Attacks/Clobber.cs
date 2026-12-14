@@ -2,11 +2,13 @@
 using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
 using System;
 using System.Collections.Generic;
@@ -23,9 +25,6 @@ namespace Test2Mod.Test2ModCode.Cards
     {
         protected override IEnumerable<DynamicVar> CanonicalVars => [
             new DamageVar(6, ValueProp.Move),
-            new CalculationBaseVar(6m),
-            new ExtraDamageVar(0m),
-            new CalculatedDamageVar(ValueProp.Move).WithMultiplier((CardModel _, Creature? target) => 1),
             new IntVar("DamageRequirement", 12),
             new RepeatVar(2),
         ];
@@ -39,19 +38,21 @@ namespace Test2Mod.Test2ModCode.Cards
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
             ArgumentNullException.ThrowIfNull(cardPlay.Target);
-            int hitCounts = 1;
-            if(base.DynamicVars.CalculatedDamage.BaseValue >= base.DynamicVars["DamageRequirement"].BaseValue)
+
+            await CreatureCmd.TriggerAnim(base.Owner.Creature, "Attack", base.Owner.Character.AttackAnimDelay);
+            await using AttackContext attackContext = await AttackCommand.CreateContextAsync(base.CombatState, choiceContext, cardPlay);
+
+            IEnumerable<DamageResult> enumerable = await CreatureCmd.Damage(choiceContext, base.CombatState?.HittableEnemies, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
+            attackContext.AddHit(enumerable);
+            int sum = 0;
+            foreach (DamageResult item in enumerable)
             {
-                hitCounts = (int)base.DynamicVars.Repeat.BaseValue;
+                sum += item.TotalDamage;
             }
-
-            await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue)
-                .WithHitCount(hitCounts)
-                .FromCard(this, cardPlay)
-                .Targeting(cardPlay.Target)
-                .WithHitFx(VfxCmd.slashPath)
-                .Execute(choiceContext);
-
+            if (sum > base.DynamicVars["DamageRequirement"].BaseValue)
+            {
+                await CreatureCmd.Damage(choiceContext, base.CombatState?.HittableEnemies, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
+            }
         }
     }
 }

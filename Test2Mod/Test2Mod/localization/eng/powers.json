@@ -11,6 +11,13 @@
   "TEST2MOD-RAGE_GEM_POWER.smartDescription": "Deal 50% more damage to [gold]Taunted[/gold] enemies.",
   "TEST2MOD-RAGE_GEM_POWER.title": "Enraged",
 
+  "TEST2MOD-ROCK_OF_WONDER_POWER.description": "At the start of your turn, transform a card in your hand into [gold]Defend -> Ultimate Defend -> Defendest[/gold].",
+  "TEST2MOD-ROCK_OF_WONDER_POWER.smartDescription": "At the start of your turn, transform a card in your hand into [gold]Defend -> Ultimate Defend -> Defendest[/gold].",
+  "TEST2MOD-ROCK_OF_WONDER_POWER.title": "Wondrous",
+
+  "TEST2MOD-STONE_COLD_POWER.description": "Gain an additional {Amount} [gold]Block[/gold] from Defend cards.",
+  "TEST2MOD-STONE_COLD_POWER.smartDescription": "Gain an additional {Amount} [gold]Block[/gold] from Defend cards.",
+  "TEST2MOD-STONE_COLD_POWER.title": "Stone Cold",
 
 
 

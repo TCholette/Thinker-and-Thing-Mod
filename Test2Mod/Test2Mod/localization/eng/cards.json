@@ -14,7 +14,7 @@
   "TEST2MOD-OUTBURST.description": "If an ally has [gold]Max Battery[/gold], Deal {Damage} damage to ALL enemies.",
   "TEST2MOD-OUTBURST.title": "Outburst",
 
-  "TEST2MOD-MORPHING_PUNCH.description": "Deal {Damage} damage twice. If this kills an enemy, gain {Stretch} [gold]stretch[/gold].",
+  "TEST2MOD-MORPHING_PUNCH.description": "Deal {Damage:diff()} damage twice. If this kills an enemy, gain {Stretch} [gold]stretch[/gold].",
   "TEST2MOD-MORPHING_PUNCH.title": "Enhance Reflexes",
 
 
@@ -25,22 +25,22 @@
   "TEST2MOD-SALVAGE.description": "Gain {Block:diff()} [gold]Block[/gold]\nAdd {Cards:diff()} [gold]Scrap[/gold] to your allies' hand",
   "TEST2MOD-SALVAGE.title": "Salvage",
 
-  "TEST2MOD-DEFEND_THEM.description": "Give an ally {Block:diff()} [gold]Block[/gold]. They [gold]Drain[/gold] {ChargeCost}",
+  "TEST2MOD-DEFEND_THEM.description": "[gold]Drain[/gold] {DrainAmount}.\n Give the target ally {Block:diff()} [gold]Block[/gold].",
   "TEST2MOD-DEFEND_THEM.title": "Defend Them",
 
   "TEST2MOD-SPOON_FEED.description": "Give an ally {Energy:energyIcons()}. Add {Cards:diff()} [gold]Scrap[/gold] to their hand",
   "TEST2MOD-SPOON_FEED.title": "Spoon Feed",
 
-  "TEST2MOD-POWER_NAP.description": "Drain {BatteryPower} [gold]Charge[/gold]. Gain {Energy:energyIcons()}",
+  "TEST2MOD-POWER_NAP.description": "Drain {DrainAmount:diff()} [gold]Charge[/gold]. Gain {Energy:energyIcons()}",
   "TEST2MOD-POWER_NAP.title": "Power Nap",
 
-  "TEST2MOD-STATIC_SKIN.description": "Requires {BatteryPower} [gold]Charge[/gold]. Gain {Block} [gold]Block[/gold].",
+  "TEST2MOD-STATIC_SKIN.description": "Requires {BatteryPower:diff()} [gold]Charge[/gold]. Gain {Block} [gold]Block[/gold].",
   "TEST2MOD-STATIC_SKIN.title": "Static Skin",
 
-  "TEST2MOD-FORTIFY.description": "Add {Cards} [gold]Defendest[/gold] in your hand",
+  "TEST2MOD-FORTIFY.description": "Add {Cards:diff} [gold]{IfUpgraded:show:Defendests+|Defendests}[/gold] in your hand",
   "TEST2MOD-FORTIFY.title": "Fortify",
 
-  "TEST2MOD-SELF_PRESERVATION.description": "Requires 1 [gold]Charge[/gold]. [gold]Drain[/gold] all allies completely and gain {Block} [gold]block[/gold].",
+  "TEST2MOD-SELF_PRESERVATION.description": "Requires 1 [gold]Charge[/gold]. [gold]Drain[/gold] all allies completely and gain {Block:diff()} [gold]block[/gold].",
   "TEST2MOD-SELF_PRESERVATION.title": "Self Preservation",
 
 
@@ -54,10 +54,10 @@
   "TEST2MOD-SHINIES_VISION.description": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] 1.{IfUpgraded:show:\nAdd {Cards} [gold]Scrap[/gold] an ally's hand.|}",
   "TEST2MOD-SHINIES_VISION.title": "Shinies' Vision",
 
-  "TEST2MOD-ROCK_OF_WONDER.description": "At the start of your turn, transform a card in your hand into a [gold]Defend[/gold], [gold]Ultimate Defend[/gold] or [gold]Defendest[/gold].",
+  "TEST2MOD-ROCK_OF_WONDER.description": "At the start of your turn, transform a card in your hand into [gold]Defend -> Ultimate Defend -> Defendest[/gold].",
   "TEST2MOD-ROCK_OF_WONDER.title": "Rock of Wonder",
 
-  "TEST2MOD-STONE_COLD.description": "Gain an additional {Block} [gold]Block[/gold] from Defend cards. Add an [gold]Ultimate Defend[/gold] to your hand.",
+  "TEST2MOD-STONE_COLD.description": "Gain an additional {Block:diff()} [gold]Block[/gold] from Defend cards. Add an [gold]Ultimate Defend[/gold] to your hand.",
   "TEST2MOD-STONE_COLD.title": "Stone Cold",
 
 
@@ -136,6 +136,8 @@
   "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!",
   "TEST2MOD-CONTRAPTION.title": "Contraption",
 
+  "TEST2MOD-DEFENDEST.description": "All players gain {Block} [gold]Block[/gold].",
+  "TEST2MOD-DEFENDEST.title": "Defendest",
 
 
 

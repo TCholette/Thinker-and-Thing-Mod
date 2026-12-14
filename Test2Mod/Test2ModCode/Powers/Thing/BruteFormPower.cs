@@ -11,10 +11,12 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Badges;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Powers;
+using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.ValueProps;
 using Test2Mod.Test2ModCode.Extensions;
 using Test2Mod.Test2MThingCodeodCode.Powers;
+
 
 namespace Test2Mod.Test2ModCode.Powers
 {
