@@ -52,7 +52,7 @@ namespace Test2Mod.Test2ModCode.Powers
             List<CardModel> list = (await CardSelectCmd.FromHand(choiceContext, player, prefs, null, this)).ToList();
             foreach (CardModel item in list)
             {
-                await CardCmd.TransformToRandom(item, player.RunState.Rng.CombatCardGeneration);
+               // await CardCmd.TransformToRandom(item, player.RunState.Rng.CombatCardGeneration);
 
                 CardModel cardModel2 = null;
                 switch (index)

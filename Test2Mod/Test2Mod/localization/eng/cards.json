@@ -136,7 +136,7 @@
   "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!",
   "TEST2MOD-CONTRAPTION.title": "Contraption",
 
-  "TEST2MOD-DEFENDEST.description": "All players gain {Block} [gold]Block[/gold].",
+  "TEST2MOD-DEFENDEST.description": "All players gain {Block:diff()} [gold]Block[/gold].",
   "TEST2MOD-DEFENDEST.title": "Defendest",
 
 

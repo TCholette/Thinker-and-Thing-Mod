@@ -22,6 +22,7 @@ namespace Test2Mod.Test2ModCode.Cards
     [Pool(typeof(ThingCardPool))]
     public class Fortify() : ThingCard(1, CardType.Skill, CardRarity.Rare, TargetType.None)
     {
+        public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Defendest>()];
         protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
 

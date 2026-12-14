@@ -51,7 +51,10 @@ namespace Test2Mod.Test2ModCode.Cards
             }
             if (sum > base.DynamicVars["DamageRequirement"].BaseValue)
             {
-                await CreatureCmd.Damage(choiceContext, cardPlay.Target, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
+                for (int i = 0; i < base.DynamicVars.Repeat.BaseValue - 1; i++)
+                {
+                    await CreatureCmd.Damage(choiceContext, cardPlay.Target, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
+                }
             }
         }
     }
