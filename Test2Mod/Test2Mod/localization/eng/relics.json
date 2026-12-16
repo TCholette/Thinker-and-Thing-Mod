@@ -1,5 +1,5 @@
 {
-  "TEST2MOD-SPARE_BATTERY.description": "Start each combat with {MaxBatteryPower} [gold]Battery Containers[/gold].",
+  "TEST2MOD-SPARE_BATTERY.description": "Start each combat with {MaxBatteryPower} [gold]Battery Containers[/gold].\nCharge 1",
   "TEST2MOD-SPARE_BATTERY.flavor": "Start each combat with {MaxBatteryPower} [gold]Battery Containers[/gold]",
   "TEST2MOD-SPARE_BATTERY.title": "Spare Battery",
 

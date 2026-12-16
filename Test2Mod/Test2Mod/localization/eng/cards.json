@@ -8,30 +8,54 @@
   "TEST2MOD-FIST_FIGHT.description": "Deal {Damage:diff()} damage. Gain {StrengthPower:diff()} [gold]Strength[/gold] this turn for each [gold]Taunt[/gold] on the enemy.",
   "TEST2MOD-FIST_FIGHT.title": "Fist Fight",
 
-  "TEST2MOD-CLOBBER.description": "Deal {Damage:diff()} damage. At {DamageRequirement:diff()} or more, hits {Repeat:diff()} times.",
+  "TEST2MOD-CLOBBER.description": "Deal {Damage:diff()} damage. If this deals {DamageRequirement:diff()} or more, hits {Repeat:diff()} times.",
   "TEST2MOD-CLOBBER.title": "Clobber",
 
   "TEST2MOD-OUTBURST.description": "If an ally has [gold]Max Battery[/gold], Deal {Damage} damage to ALL enemies.",
   "TEST2MOD-OUTBURST.title": "Outburst",
 
-  "TEST2MOD-MORPHING_PUNCH.description": "Deal {Damage:diff()} damage. If this kills an enemy, gain {StretchPower:diff()} [gold]Stretch[/gold].",
+  "TEST2MOD-MORPHING_PUNCH.description": "Deal {Damage:diff()} damage.\nIf this kills an enemy, gain {StretchPower:diff()} [gold]Stretch[/gold].",
   "TEST2MOD-MORPHING_PUNCH.title": "Morphing Punch",
 
+  "TEST2MOD-SLAP_AWAKE.description": "Deal {Damage:diff()} damage.\nRemove all [gold]Taunt[/gold] from the target.",
+  "TEST2MOD-SLAP_AWAKE.title": "Slap Awake",
+
+  "TEST2MOD-BRAWL.description": "Deal {Damage:diff()} damage.\nIf the enemy is [gold]Taunted[/gold], hits twice.",
+  "TEST2MOD-BRAWL.title": "Brawl",
+
+  "TEST2MOD-DEFEND_PUNCH.description": "Gain {Block:diff()} Block.\nDeal {Damage:diff()} damage.",
+  "TEST2MOD-DEFEND_PUNCH.title": "Defend Punch",
+
+  "TEST2MOD-PICKPOCKET.description": "Deal {Damage:diff()} damage.\nAdd a [gold]Scap[/gold] to your allies' hand.",
+  "TEST2MOD-PICKPOCKET.title": "Pickpocket",
+
+  "TEST2MOD-JOLT.description": "Requires {BatteryPower:diff()} [gold]Charge[/gold].\nDeal {Damage:diff()} damage.",
+  "TEST2MOD-JOLT.title": "Jolt",
+
+  "TEST2MOD-PULSAR_SLASH.description": "Requires {BatteryPower:diff()} [gold]Charge[/gold].\nDeal {Damage:diff()} damage twice.",
+  "TEST2MOD-PULSAR_SLASH.title": "Pulsar Slash",
+
+  "TEST2MOD-AGILE_HOOK.description": "Deal {Damage:diff()} damage.\nGive [gold]Adroit[/gold] to a card in your hand.",
+  "TEST2MOD-AGILE_HOOK.title": "Agile Hook",
+
+  "TEST2MOD-ION_BLAST.description": "[gold]Drain[/gold] {DrainAmount:diff()}.\nDeal {Damage:diff()} damage to ALL enemies.",
+  "TEST2MOD-ION_BLAST.title": "Ion Blast",
 
 
-  "TEST2MOD-DEFEND_THING.description": "Gain {Block:diff()} [gold]Block[/gold]",
+
+  "TEST2MOD-DEFEND_THING.description": "Gain {Block:diff()} [gold]Block[/gold].",
   "TEST2MOD-DEFEND_THING.title": "Defend",
 
-  "TEST2MOD-SALVAGE.description": "Gain {Block:diff()} [gold]Block[/gold]\nAdd {Cards:diff()} [gold]Scrap[/gold] to your allies' hand",
+  "TEST2MOD-SALVAGE.description": "Gain {Block:diff()} [gold]Block[/gold]\nAdd {Cards:diff()} [gold]Scrap[/gold] to your allies' hand.",
   "TEST2MOD-SALVAGE.title": "Salvage",
 
-  "TEST2MOD-DEFEND_THEM.description": "[gold]Drain[/gold] {DrainAmount}.\n Give the target ally {Block:diff()} [gold]Block[/gold].",
+  "TEST2MOD-DEFEND_THEM.description": "[gold]Drain[/gold] {DrainAmount:diff()}.\n Give the target ally {Block:diff()} [gold]Block[/gold].",
   "TEST2MOD-DEFEND_THEM.title": "Defend Them",
 
   "TEST2MOD-SPOON_FEED.description": "Give an ally {Energy:energyIcons()}. Add {Cards:diff()} [gold]Scrap[/gold] to their hand",
   "TEST2MOD-SPOON_FEED.title": "Spoon Feed",
 
-  "TEST2MOD-POWER_NAP.description": "Drain {DrainAmount:diff()} [gold]Charge[/gold]. Gain {Energy:energyIcons()}",
+  "TEST2MOD-POWER_NAP.description": "Drain {DrainAmount:diff()}.\nGain {Energy:energyIcons()}",
   "TEST2MOD-POWER_NAP.title": "Power Nap",
 
   "TEST2MOD-STATIC_SKIN.description": "Requires {BatteryPower:diff()} [gold]Charge[/gold]. Gain {Block} [gold]Block[/gold].",
@@ -42,6 +66,33 @@
 
   "TEST2MOD-SELF_PRESERVATION.description": "Requires 1 [gold]Charge[/gold]. [gold]Drain[/gold] ALL allies completely and gain {Block:diff()} [gold]block[/gold].",
   "TEST2MOD-SELF_PRESERVATION.title": "Self Preservation",
+
+  "TEST2MOD-OVERPROTECT.description": "Gain {Block:diff()} [gold]Block[/gold]",
+  "TEST2MOD-OVERPROTECT.title": "Overprotect",
+
+  "TEST2MOD-WEAVE.description": "Gain {Block:diff()} [gold]Block[/gold].\nIf an enemy is [gold]Taunted[/gold], gain [gold]Block[/gold] and additional time.",
+  "TEST2MOD-WEAVE.title": "Weave",
+
+  "TEST2MOD-CHARGED_DEFEND.description": "[gold]Drain[/gold] {DrainAmount:diff()}.\nGain {Block:diff()} [gold]Block[/gold].",
+  "TEST2MOD-CHARGED_DEFEND.title": "Charged Defend",
+
+  "TEST2MOD-GROUP_HUG.description": "ALL players gain {Block:diff()} [gold]Block[/gold].",
+  "TEST2MOD-GROUP_HUG.title": "Group Hug",
+
+  "TEST2MOD-APPEASING_VOICE.description": "Apply {WeakPower:diff()} [gold]Weak[/gold].\nApply {Repeat:diff()} more if the enemy is [gold]Taunted[/gold].",
+  "TEST2MOD-APPEASING_VOICE.title": "Appeasing Voice",
+
+  "TEST2MOD-CARE_PACKAGE.description": "Add {Cards:diff()} [gold]Scrap[/gold] to your allies' hand.",
+  "TEST2MOD-CARE_PACKAGE.title": "Care Package",
+
+  "TEST2MOD-SCAREDY_CAT.description": "Draw {Cards:diff()} cards. If you draw a \"Defend\" card, {IfUpgraded:show:upgrade it and |}play it.",
+  "TEST2MOD-SCAREDY_CAT.title": "Scaredy Cat",
+
+  "TEST2MOD-LATE_DEFEND.description": "Gain {Block:diff()} [gold]Block[/gold] next turn.",
+  "TEST2MOD-LATE_DEFEND.title": "Late Defend",
+
+
+
 
 
 
@@ -139,7 +190,7 @@
   "TEST2MOD-SCRAP.description": "When exhausted, gain {Energy:energyIcons()} and draw 1 card.",
   "TEST2MOD-SCRAP.title": "Scrap",
 
-  "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!\nIncrease by 1 when [gold]retained[/gold]",
+  "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!",
   "TEST2MOD-CONTRAPTION.title": "Contraption",
 
   "TEST2MOD-DEFENDEST.description": "ALL players gain {Block:diff()} [gold]Block[/gold].",

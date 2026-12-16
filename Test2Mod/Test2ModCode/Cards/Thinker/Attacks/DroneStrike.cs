@@ -21,7 +21,7 @@ using Test2Mod.Test2ModCode.Powers;
 namespace Test2Mod.Test2ModCode.Cards
 {
     [Pool(typeof(ThinkerCardPool))]
-    public class DroneStrike() : ThinkerCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+    public class DroneStrike() : ThinkerCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
         protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike];
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<EnginePower>(),];

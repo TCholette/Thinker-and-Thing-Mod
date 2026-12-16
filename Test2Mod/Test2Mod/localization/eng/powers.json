@@ -30,8 +30,8 @@
   "TEST2MOD-GENIUS_FORM_POWER.smartDescription": "At the start of your turn, play a random card in your Exhaust Pile",
   "TEST2MOD-GENIUS_FORM_POWER.title": "Genius Form",
 
-  "TEST2MOD-ENGINE_POWER.description": "At the start of your turn, deal {Amount} damage to all enemies and reduces by 1",
-  "TEST2MOD-ENGINE_POWER.smartDescription": "At the start of your turn, deal {Amount} damage to all enemies and reduces by 1",
+  "TEST2MOD-ENGINE_POWER.description": "At the end of your turn, deal {Amount} damage to all enemies and reduces by 1",
+  "TEST2MOD-ENGINE_POWER.smartDescription": "At the end of your turn, deal {Amount} damage to all enemies and reduces by 1",
   "TEST2MOD-ENGINE_POWER.title": "Engine",
 
   "TEST2MOD-MAXIMUM_SPEED_POWER.description": "Tinker {Amount} each turn.",

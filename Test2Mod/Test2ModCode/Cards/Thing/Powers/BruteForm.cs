@@ -22,7 +22,14 @@ namespace Test2Mod.Test2ModCode.Cards
             {
                 if (c.Tags.Contains(CardTag.Defend))
                 {
-                    CardCmd.Enchant<Swift>(c, 1);
+                    if (c.Enchantment is Swift swift)
+                    {
+                        swift.Status = MegaCrit.Sts2.Core.Entities.Enchantments.EnchantmentStatus.Normal;
+                    }
+                    else if (c.Enchantment == null)
+                    {
+                        CardCmd.Enchant<Swift>(c, 1);
+                    }
                 }
             }
 

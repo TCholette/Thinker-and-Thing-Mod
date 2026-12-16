@@ -31,7 +31,7 @@ namespace Test2Mod.Test2ModCode.Cards
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
-            if (BatteryPower.HighestBatteryCurrent.amount > this.DynamicVars["BatteryPower"].BaseValue)
+            if (BatteryPower.HighestBatteryCurrent.amount >= this.DynamicVars["BatteryPower"].BaseValue)
             {
                 await CreatureCmd.GainBlock(this.Owner.Creature, this.DynamicVars.Block, cardPlay);
             }

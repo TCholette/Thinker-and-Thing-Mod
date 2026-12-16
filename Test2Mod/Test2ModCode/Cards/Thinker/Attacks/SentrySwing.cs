@@ -26,12 +26,12 @@ namespace Test2Mod.Test2ModCode.Cards
         public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Contraption>(),];
         protected override IEnumerable<DynamicVar> CanonicalVars => [
-            new DamageVar(15, ValueProp.Move),
+            new DamageVar(10, ValueProp.Move),
             new RepeatVar(1).WithTooltip("TEST2MOD-TINKER")
         ];
         protected override void OnUpgrade()
         {
-            this.DynamicVars.Damage.UpgradeValueBy(5);
+            this.DynamicVars.Damage.UpgradeValueBy(3);
         }
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

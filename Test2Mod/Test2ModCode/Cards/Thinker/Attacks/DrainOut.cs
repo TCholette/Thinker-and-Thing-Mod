@@ -43,7 +43,7 @@ namespace Test2Mod.Test2ModCode.Cards
                 .WithHitFx("vfx/vfx_attack_blunt", null, "blunt_attack.mp3")
                 .Execute(choiceContext)).Results.SelectMany((List<DamageResult> r) => r).Any((DamageResult r) => r.WasTargetKilled))
             {
-                await PowerCmd.Apply<BatteryPower>(choiceContext, cardPlay.Target, base.DynamicVars["BatteryPower"].BaseValue, base.Owner.Creature, this);
+                await PowerCmd.Apply<BatteryPower>(choiceContext, base.Owner.Creature, base.DynamicVars["BatteryPower"].BaseValue, base.Owner.Creature, this);
             }
         }
     }

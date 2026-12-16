@@ -21,8 +21,14 @@ namespace Test2Mod.Test2ModCode.Relics
     [Pool(typeof(ThingRelicPool))]
     public class SpareBattery : ThinkerRelic
     {
-        protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<MaxBatteryPower>(4m)];
-        protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<MaxBatteryPower>()];
+        protected override IEnumerable<DynamicVar> CanonicalVars => [
+            new PowerVar<MaxBatteryPower>(4m),
+            new PowerVar<BatteryPower>(1m)
+            ];
+        protected override IEnumerable<IHoverTip> ExtraHoverTips => [
+            HoverTipFactory.FromPower<MaxBatteryPower>(),
+            HoverTipFactory.FromPower<BatteryPower>(),
+         ];
         //public override RelicModel GetUpgradeReplacement() => ModelDb.Relic<BetterStarter>();
         public override string PackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".RelicImagePath();
 
@@ -37,6 +43,7 @@ namespace Test2Mod.Test2ModCode.Relics
             {
                 Flash();
                 await PowerCmd.Apply<MaxBatteryPower>(new ThrowingPlayerChoiceContext(), base.Owner.Creature, base.DynamicVars["MaxBatteryPower"].IntValue, base.Owner.Creature, null);
+                await PowerCmd.Apply<BatteryPower>(new ThrowingPlayerChoiceContext(), base.Owner.Creature, base.DynamicVars["BatteryPower"].IntValue, base.Owner.Creature, null);
             }
         }
     }

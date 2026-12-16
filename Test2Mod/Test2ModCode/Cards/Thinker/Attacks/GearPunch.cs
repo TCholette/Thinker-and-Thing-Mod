@@ -23,7 +23,7 @@ namespace Test2Mod.Test2ModCode.Cards
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Contraption>(),];
         protected override IEnumerable<DynamicVar> CanonicalVars => [
             new DamageVar(6, ValueProp.Move),
-            new DynamicVar("TinkerAmount", 2).WithTooltip("TEST2MOD-TINKER")
+            new DynamicVar("TinkerAmount", 3).WithTooltip("TEST2MOD-TINKER")
         ];
         protected override void OnUpgrade() {
             this.DynamicVars.Damage.UpgradeValueBy(3);

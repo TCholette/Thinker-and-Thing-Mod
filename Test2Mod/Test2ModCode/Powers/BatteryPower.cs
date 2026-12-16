@@ -32,6 +32,11 @@ namespace Test2Mod.Test2ModCode.Powers
 
         public override async Task AfterSideTurnStart(CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
         {
+            if (base.Owner.Player?.PlayerCombatState?.TurnNumber <= 1)
+            {
+                _highestBatteryCurrent = new(null, 0);
+                _lowestNonZeroBatteryCurrent = new(null, 100);
+            }
             if (participants.Contains(base.Owner))
             {
                 Flash();

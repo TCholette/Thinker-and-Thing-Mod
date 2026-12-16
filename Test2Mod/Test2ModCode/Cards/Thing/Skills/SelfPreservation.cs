@@ -31,6 +31,7 @@ namespace Test2Mod.Test2ModCode.Cards
         protected override bool ShouldGlowGoldInternal => BatteryPower.HighestBatteryCurrent.amount >= 1;
         protected override IEnumerable<DynamicVar> CanonicalVars => [
             new BlockVar(20, ValueProp.Move),
+            new DynamicVar("DrainAmount", 1).WithTooltip("TEST2MOD-DRAIN_TARGET")
         ];
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [/*HoverTipFactory.Static(DefendThem.RequireCharge), */HoverTipFactory.FromPower<BatteryPower>()];
         protected override void OnUpgrade()
@@ -40,7 +41,6 @@ namespace Test2Mod.Test2ModCode.Cards
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
-            ArgumentNullException.ThrowIfNull(cardPlay.Target);
 
             if (BatteryPower.HighestBatteryCurrent.amount >= 1)
             {
