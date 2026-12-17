@@ -25,7 +25,7 @@ namespace Test2Mod.Test2ModCode.Cards
     [Pool(typeof(ThingCardPool))]
     public class AgileHook() : ThingCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
     {
-        protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(7, ValueProp.Move), new IntVar("AdroitAmount", 1)];
+        protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(7, ValueProp.Move), new IntVar("AdroitAmount", 2)];
         protected override void OnUpgrade()
         {
             this.DynamicVars.Damage.UpgradeValueBy(2);
@@ -45,7 +45,10 @@ namespace Test2Mod.Test2ModCode.Cards
             CardModel cardModel = (await CardSelectCmd.FromHand(prefs: new CardSelectorPrefs(base.SelectionScreenPrompt, 1), context: choiceContext, player: base.Owner, filter: (CardModel c) => c.Enchantment is not Adroit, source: this)).FirstOrDefault();
             if (cardModel != null)
             {
-                CardCmd.Enchant<Adroit>(cardModel, base.DynamicVars["AdroitAmount"].BaseValue);
+                if (cardModel.Enchantment == null)
+                {
+                    CardCmd.Enchant<Adroit>(cardModel, base.DynamicVars["AdroitAmount"].BaseValue);
+                }
             }
         }
     }

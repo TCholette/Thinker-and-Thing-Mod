@@ -42,7 +42,7 @@ public class BruteFormPower : ThingPower
                 return false;
             }
 
-            modifiedCost = default(decimal);
+            modifiedCost = originalCost - 1;
             return true;
 
         }

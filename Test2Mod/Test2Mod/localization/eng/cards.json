@@ -35,7 +35,7 @@
   "TEST2MOD-PULSAR_SLASH.description": "Requires {BatteryPower:diff()} [gold]Charge[/gold].\nDeal {Damage:diff()} damage twice.",
   "TEST2MOD-PULSAR_SLASH.title": "Pulsar Slash",
 
-  "TEST2MOD-AGILE_HOOK.description": "Deal {Damage:diff()} damage.\nGive [gold]Adroit[/gold] to a card in your hand.",
+  "TEST2MOD-AGILE_HOOK.description": "Deal {Damage:diff()} damage.\nGive {AdroitAmount:diff()} [gold]Adroit[/gold] to a card in your hand.",
   "TEST2MOD-AGILE_HOOK.title": "Agile Hook",
 
   "TEST2MOD-ION_BLAST.description": "[gold]Drain[/gold] {DrainAmount:diff()}.\nDeal {Damage:diff()} damage to ALL enemies.",
@@ -99,7 +99,7 @@
   "TEST2MOD-ZAP_TRAP.description": "At the start of your turn, Stun a random enemy",
   "TEST2MOD-ZAP_TRAP.title": "Zap Trap",
 
-  "TEST2MOD-BRUTE_FORM.description": "All your cards containing \"Defend\" gain Swift 1 and are free to play this combat.",
+  "TEST2MOD-BRUTE_FORM.description": "All your cards containing \"Defend\" gain Swift 1 and cost 1 less.",
   "TEST2MOD-BRUTE_FORM.title": "Brute Form",
 
   "TEST2MOD-SHINIES_VISION.description": "When you create a [gold]Scrap[/gold], give it [gold]Swift[/gold] 1.{IfUpgraded:show:\nAdd {Cards} [gold]Scrap[/gold] an ally's hand.|}",
