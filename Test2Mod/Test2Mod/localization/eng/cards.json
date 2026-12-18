@@ -129,8 +129,40 @@
   "TEST2MOD-ANNOY.description": "Deal {Damage:diff()} Damage.\nApply {TauntPower:diff()} [gold]Taunt[/gold].\nApply {VulnerablePower:diff()} [gold]Vulnerable[/gold]",
   "TEST2MOD-ANNOY.title": "Annoy",
 
-  "TEST2MOD-GEAR_PUNCH.description": "Deal {Damage:diff()} damage. [gold]Tinker[/gold] {TinkerAmount:diff()}.",
-  "TEST2MOD-GEAR_PUNCH.title": "Gear Punch",
+
+  "TEST2MOD-GEAR_THROW.description": "Deal {Damage:diff()} damage.\n[gold]Tinker[/gold] {TinkerAmount:diff()}.",
+  "TEST2MOD-GEAR_THROW.title": "Gear Throw",
+
+  "TEST2MOD-MAGNET_PUNCH.description": "Deal {Damage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage for each [gold]Scrap[/gold] in your hand.",
+  "TEST2MOD-MAGNET_PUNCH.title": "Magnet Punch",
+
+  "TEST2MOD-JUNK_SLASH.description": "Exhaust a [gold]Scrap[/gold] in your hand to deal {Damage:diff()} damage to ALL enemies.",
+  "TEST2MOD-JUNK_SLASH.title": "Junk Slash",
+
+  "TEST2MOD-SIPHON.description": "Deal {Damage:diff()} damage.\n[gold]Charge[/gold] {BatteryPower:diff()}.",
+  "TEST2MOD-SIPHON.title": "Siphon",
+
+  "TEST2MOD-SHRED.description": "Deal {Damage:diff()} damage.\nApply {TauntPower:diff()} [gold]Taunt[/gold].",
+  "TEST2MOD-SHRED.title": "Shred",
+
+  "TEST2MOD-PRIDE_SHOT.description": "Deal {Damage:diff()} damage.\nDeals double damage if you have an [gold]Engine[/gold].",
+  "TEST2MOD-PRIDE_SHOT.title": "Pride Shot",
+
+  "TEST2MOD-STEADY_SHOT.description": "Deal {Damage:diff()} damage.\nIf you have [gold]Block[/gold], draw {Cards:diff()} cards.",
+  "TEST2MOD-STEADY_SHOT.title": "Steady Shot",
+
+  "TEST2MOD-INVENTIVE_STRIKE.description": "Deal {Damage:diff()} damage.\nUpgrade {IsUpgraded:show:ALL|a} [gold]Power Card[/gold] in your hand..",
+  "TEST2MOD-INVENTIVE_STRIKE.title": "Inventive Strike",
+
+  "TEST2MOD-EXHAUST_PIPE.description": "Deal {Damage:diff()} damage.\nGive [gold]Exhaust[/gold] to {IsUpgraded:show:2 cards|a card} in your hand.",
+  "TEST2MOD-EXHAUST_PIPE.title": "Exhaust Pipe",
+
+  "TEST2MOD-ABUSE.description": "Deal {Damage:diff()} damage to an ally.\nGain {Block:diff()} [gold]Block[/gold].",
+  "TEST2MOD-ABUSE.title": "Abuse",
+
+  "TEST2MOD-QUICK_TRIGGER.description": "Deal {Damage:diff()} damage twice.\nNext turn, lose {Energy:energyIcons()}.",
+  "TEST2MOD-QUICK_TRIGGER.title": "Quick Trigger",
+
 
   "TEST2MOD-DRONE_STRIKE.description": "Deal {Damage:diff()} damage. [gold]Trigger your Engine[/gold] {IfUpgraded:show:twice|}.",
   "TEST2MOD-DRONE_STRIKE.title": "Drone Strike",
@@ -145,30 +177,48 @@
 
 
 
-
   "TEST2MOD-DEFEND_THINKER.description": "Gain {Block:diff()} [gold]Block[/gold]",
   "TEST2MOD-DEFEND_THINKER.title": "Defend",
+
+
+
+  "TEST2MOD-HIDE_AND_SEEK.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {TauntPower:diff()} [gold]Taunt[/gold].",
+  "TEST2MOD-HIDE_AND_SEEK.title": "Hide and Seek",
+
+  "TEST2MOD-MOLD_MACHINE.description": "Gain {Block:diff()} Block.\n[gold]Tinker[/gold] {TinkerAmount:diff()}.",
+  "TEST2MOD-MOLD_MACHINE.title": "Mold Machine",
+
+  "TEST2MOD-POWER_ARMOR.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Charge[/gold] {BatteryPower:diff()}.",
+  "TEST2MOD-POWER_ARMOR.title": "Power Armor",
+
+  "TEST2MOD-BLAST_OFF.description": "Trigger your [gold]Engine[/gold].",
+  "TEST2MOD-BLAST_OFF.title": "Blast-Off",
+
+  "TEST2MOD-REPURPOSE.description": "Exhaust a [gold]Scrap[/gold] to gain {Block:diff()} [gold]Block[/gold].",
+  "TEST2MOD-REPURPOSE.title": "Repurpose",
+
+  "TEST2MOD-BATTERY_PACK.description": "[gold]Charge[/gold] {BatteryPower}.",
+  "TEST2MOD-BATTERY_PACK.title": "Battery Pack",
+
+  "TEST2MOD-GLUE_SPRAY.description": "Apply {WeakPower:diff()} [gold]Weak[/gold].\n Draw {Cards:diff()} cards.",
+  "TEST2MOD-GLUE_SPRAY.title": "Glue Spray",
+
+
+
+  "TEST2MOD-OVERTIME.description": "Tinker {TinkerAmount:diff()} X times.",
+  "TEST2MOD-OVERTIME.title": "Overtime",
 
   "TEST2MOD-EXPERIMENT.description": "Exhaust {Cards:diff()} [gold]Scraps[/gold].\nCharge {BatteryPower:diff()} for each [gold]Scrap[/gold] exhausted",
   "TEST2MOD-EXPERIMENT.title": "Experiment",
 
-  "TEST2MOD-SURGE.description": "[gold]Charge[/gold] ALL your [gold]Battery Containers[/gold]",
-  "TEST2MOD-SURGE.title": "Surge",
-
-  "TEST2MOD-HIDE_AND_SEEK.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {TauntPower:diff()} [gold]Taunt[/gold].",
-  "TEST2MOD-HIDE_AND_SEEK.title": "Hide and Seek",
 
   "TEST2MOD-SYSTEMS_ONLINE.description": "Trigger your [gold]Engine[/gold] for each [gold]Battery[/gold] you have.",
   "TEST2MOD-SYSTEMS_ONLINE.title": "Systems Online",
 
-  "TEST2MOD-MOLD_MACHINE.description": "Gain {Block} Block. [gold]Tinker[/gold] {TinkerAmount:diff()}.",
-  "TEST2MOD-MOLD_MACHINE.title": "Mold Machine",
+  "TEST2MOD-SURGE.description": "[gold]Charge[/gold] ALL your [gold]Battery Containers[/gold]",
+  "TEST2MOD-SURGE.title": "Surge",
 
-  "TEST2MOD-POWER_ARMOR.description": "Gain {Block} [gold]Block[/gold]. [gold]Charge[/gold] {BatteryPower}.",
-  "TEST2MOD-POWER_ARMOR.title": "Power Armor",
 
-  "TEST2MOD-OVERTIME.description": "Tinker {TinkerAmount:diff()} X times.",
-  "TEST2MOD-OVERTIME.title": "Overtime",
 
 
 
@@ -190,7 +240,7 @@
   "TEST2MOD-SCRAP.description": "When exhausted, gain {Energy:energyIcons()} and draw 1 card.",
   "TEST2MOD-SCRAP.title": "Scrap",
 
-  "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!",
+  "TEST2MOD-CONTRAPTION.description": "Start your [gold]Engine[/gold] {Repeat:diff()} times!\nIf you already have one, set it the the Greatest amount.",
   "TEST2MOD-CONTRAPTION.title": "Contraption",
 
   "TEST2MOD-DEFENDEST.description": "ALL players gain {Block:diff()} [gold]Block[/gold].",

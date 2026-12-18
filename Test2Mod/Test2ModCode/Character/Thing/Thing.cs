@@ -2,6 +2,7 @@
 using BaseLib.Utils.NodeFactories;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
+using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
@@ -24,6 +25,8 @@ public class Thing : PlaceholderCharacterModel
         public override CharacterGender Gender => CharacterGender.Neutral;
         public override int StartingHp => 90;
 
+        public override string CustomCharacterSelectBg =>
+            Path.Join(MainFile.ResPath, "scenes", "char_select_bg_thing.tscn");
         public override IEnumerable<CardModel> StartingDeck => [
             ModelDb.Card<StrikeThing>(),
             ModelDb.Card<StrikeThing>(),

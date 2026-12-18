@@ -1,4 +1,5 @@
 ﻿using BaseLib.Utils;
+using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -22,6 +23,8 @@ namespace Test2Mod.Test2ModCode.Cards
 [Pool(typeof(TokenCardPool))]
     public class Contraption() : ThingCard(1, CardType.Power, CardRarity.Token, TargetType.Self)
     {
+        protected override bool ShouldGlowRedInternal => base.DynamicVars.Repeat.BaseValue <= base.Owner.Creature.GetPowerAmount<EnginePower>();
+        protected override bool ShouldGlowGoldInternal => base.DynamicVars.Repeat.BaseValue > base.Owner.Creature.GetPowerAmount<EnginePower>();
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<EnginePower>()];
         public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];
         public bool CreatedThroughTinker;
@@ -31,7 +34,8 @@ namespace Test2Mod.Test2ModCode.Cards
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
-            await PowerCmd.Apply<EnginePower>(choiceContext, base.Owner.Creature, base.DynamicVars.Repeat.BaseValue, base.Owner.Creature, this);
+            decimal increaseAmount = (decimal)MathF.Max(0, (float)(base.DynamicVars.Repeat.BaseValue - base.Owner.Creature.GetPowerAmount<EnginePower>()));
+            await PowerCmd.Apply<EnginePower>(choiceContext, base.Owner.Creature, increaseAmount, base.Owner.Creature, this);
         }
 
         public void AfterTinker()
