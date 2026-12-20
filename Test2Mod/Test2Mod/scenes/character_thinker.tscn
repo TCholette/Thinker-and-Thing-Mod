@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://bsemwnkxvmp5c"]
+
+[ext_resource type="Texture2D" uid="uid://b42e2wriftskm" path="res://Test2Mod/images/sprites/thinker_sprite.png" id="1_oagy4"]
+
+[node name="CharacterThinker" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -260)
+texture = ExtResource("1_oagy4")

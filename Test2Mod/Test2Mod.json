@@ -3,7 +3,7 @@
   "name": "Thinker and Thing",
   "author": "Tristan Cholette",
   "description": "A mod that adds two playable mutiplayer-centric characters",
-  "version": "v0.0.5",
+  "version": "v0.0.6",
   "min_game_version": "0.107.0",
   "has_pck": true,
   "has_dll": true,

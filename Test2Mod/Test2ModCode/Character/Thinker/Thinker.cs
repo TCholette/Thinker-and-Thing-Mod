@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Models.Relics;
+using MegaCrit.Sts2.Core.Nodes.Combat;
 using Test2Mod.Test2ModCode.Cards;
 using Test2Mod.Test2ModCode.Extensions;
 using Test2Mod.Test2ModCode.Relics;
@@ -24,6 +25,13 @@ public class Thinker : PlaceholderCharacterModel
         public override CharacterGender Gender => CharacterGender.Masculine;
         public override int StartingHp => 60;
 
+
+        public override NCreatureVisuals? CreateCustomVisuals()
+        {
+            return NodeFactory<NCreatureVisuals>.CreateFromScene(Path.Join(MainFile.ResPath, "scenes", "character_thinker.tscn"));
+        }
+        public override string CustomCharacterSelectBg =>
+            Path.Join(MainFile.ResPath, "scenes", "char_select_bg_thinker.tscn");
         public override IEnumerable<CardModel> StartingDeck => [
             ModelDb.Card<StrikeThinker>(),
             ModelDb.Card<StrikeThinker>(),

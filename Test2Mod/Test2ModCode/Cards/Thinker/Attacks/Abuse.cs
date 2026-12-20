@@ -9,14 +9,16 @@ using Test2Mod.Test2ModCode.Character;
 namespace Test2Mod.Test2ModCode.Cards
 {
     [Pool(typeof(ThinkerCardPool))]
-    public class Abuse() : ThinkerCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+    public class Abuse() : ThinkerCard(2, CardType.Attack, CardRarity.Common, TargetType.AnyAlly)
     {
         protected override IEnumerable<DynamicVar> CanonicalVars => [
-            new DamageVar(6, ValueProp.Move),
+            new DamageVar(5, ValueProp.Move),
+            new BlockVar(16, ValueProp.Move),
         ];
         protected override void OnUpgrade()
         {
-            this.DynamicVars.Damage.UpgradeValueBy(3);
+            this.DynamicVars.Block.UpgradeValueBy(4);
+            //this.DynamicVars.Damage.UpgradeValueBy(3);
         }
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -28,6 +30,8 @@ namespace Test2Mod.Test2ModCode.Cards
                 .Targeting(cardPlay.Target)
                 .WithHitFx(VfxCmd.slashPath)
                 .Execute(choiceContext);
+
+            await CreatureCmd.GainBlock(this.Owner.Creature, this.DynamicVars.Block, cardPlay);
         }
     }
 }

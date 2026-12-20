@@ -24,6 +24,8 @@ namespace Test2Mod.Test2ModCode.Cards
 [Pool(typeof(ThinkerCardPool))]
     public class Experiment() : ThinkerCard(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
+        protected override bool ShouldGlowRedInternal => PileType.Hand.GetPile(base.Owner).Cards.Count((CardModel c) => c is Scrap) <= 0;
+        protected override bool ShouldGlowGoldInternal => PileType.Hand.GetPile(base.Owner).Cards.Count((CardModel c) => c is Scrap) > 0;
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Scrap>(), HoverTipFactory.FromPower<BatteryPower>()];
         protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<BatteryPower>(1), new CardsVar(2)];
         protected override void OnUpgrade() => AddKeyword(CardKeyword.Retain);

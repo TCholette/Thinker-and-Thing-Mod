@@ -1,22 +1,39 @@
-﻿using BaseLib.Utils;
+﻿using BaseLib.Abstracts;
+using BaseLib.Extensions;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models.Cards;
+using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using Test2Mod.Test2ModCode.Character;
+using Test2Mod.Test2ModCode.Powers;
 
 namespace Test2Mod.Test2ModCode.Cards
 {
     [Pool(typeof(ThinkerCardPool))]
     public class Shred() : ThinkerCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
     {
-        protected override IEnumerable<DynamicVar> CanonicalVars => [
-            new DamageVar(6, ValueProp.Move),
+        protected override IEnumerable<IHoverTip> ExtraHoverTips => [
+            HoverTipFactory.FromPower<TauntPower>()
         ];
+        protected override IEnumerable<DynamicVar> CanonicalVars => [
+            new DamageVar(10, ValueProp.Move),
+            new PowerVar<TauntPower>(2m),
+        ];
+
         protected override void OnUpgrade()
         {
             this.DynamicVars.Damage.UpgradeValueBy(3);
+            this.DynamicVars["TauntPower"].UpgradeValueBy(1);
         }
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -28,6 +45,8 @@ namespace Test2Mod.Test2ModCode.Cards
                 .Targeting(cardPlay.Target)
                 .WithHitFx(VfxCmd.slashPath)
                 .Execute(choiceContext);
+
+            await PowerCmd.Apply<TauntPower>(choiceContext, cardPlay.Target, base.DynamicVars["TauntPower"].BaseValue, this.Owner.Creature, this);
         }
     }
 }

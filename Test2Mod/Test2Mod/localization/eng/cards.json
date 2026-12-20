@@ -133,7 +133,7 @@
   "TEST2MOD-GEAR_THROW.description": "Deal {Damage:diff()} damage.\n[gold]Tinker[/gold] {TinkerAmount:diff()}.",
   "TEST2MOD-GEAR_THROW.title": "Gear Throw",
 
-  "TEST2MOD-MAGNET_PUNCH.description": "Deal {Damage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage for each [gold]Scrap[/gold] in your hand.",
+  "TEST2MOD-MAGNET_PUNCH.description": "Deal {CalculatedDamage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage for each [gold]Scrap[/gold] in your hand.",
   "TEST2MOD-MAGNET_PUNCH.title": "Magnet Punch",
 
   "TEST2MOD-JUNK_SLASH.description": "Exhaust a [gold]Scrap[/gold] in your hand to deal {Damage:diff()} damage to ALL enemies.",
@@ -151,10 +151,10 @@
   "TEST2MOD-STEADY_SHOT.description": "Deal {Damage:diff()} damage.\nIf you have [gold]Block[/gold], draw {Cards:diff()} cards.",
   "TEST2MOD-STEADY_SHOT.title": "Steady Shot",
 
-  "TEST2MOD-INVENTIVE_STRIKE.description": "Deal {Damage:diff()} damage.\nUpgrade {IsUpgraded:show:ALL|a} [gold]Power Card[/gold] in your hand..",
+  "TEST2MOD-INVENTIVE_STRIKE.description": "Deal {Damage:diff()} damage.\nUpgrade {IfUpgraded:show:ALL Powers|a Power} in your hand..",
   "TEST2MOD-INVENTIVE_STRIKE.title": "Inventive Strike",
 
-  "TEST2MOD-EXHAUST_PIPE.description": "Deal {Damage:diff()} damage.\nGive [gold]Exhaust[/gold] to {IsUpgraded:show:2 cards|a card} in your hand.",
+  "TEST2MOD-EXHAUST_PIPE.description": "Deal {Damage:diff()} damage.\nGive [gold]Exhaust[/gold] to {Cards:diff()} {Cards:plural:card|cards} in your hand.",
   "TEST2MOD-EXHAUST_PIPE.title": "Exhaust Pipe",
 
   "TEST2MOD-ABUSE.description": "Deal {Damage:diff()} damage to an ally.\nGain {Block:diff()} [gold]Block[/gold].",

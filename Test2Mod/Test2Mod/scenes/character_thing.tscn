@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://1dxk853cdwle"]
+
+[ext_resource type="Texture2D" uid="uid://1igr17licteh" path="res://Test2Mod/images/sprites/thing_sprite.png" id="1_s7trv"]
+
+[node name="CharacterThing" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -260)
+texture = ExtResource("1_s7trv")

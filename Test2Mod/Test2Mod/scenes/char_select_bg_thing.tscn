@@ -1,0 +1,51 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8hnw7vu5p4xj"]
+
+[ext_resource type="Texture2D" uid="uid://cmb8dj6mc3cah" path="res://Test2Mod/images/card_portraits/big/defend_them.png" id="1_51rp6"]
+
+[sub_resource type="Gradient" id="Gradient_8b1go"]
+offsets = PackedFloat32Array(0, 0.178337, 0.573304, 1)
+colors = PackedColorArray(0.913725, 0.313726, 0.227451, 0, 0.913725, 0.313726, 0.227451, 1, 0.827451, 0.411765, 0.258824, 1, 0, 0, 0, 1)
+
+[sub_resource type="Gradient" id="Gradient_jp6li"]
+offsets = PackedFloat32Array(0, 0.178337, 1)
+colors = PackedColorArray(0.913725, 0.313726, 0.227451, 0, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[node name="char_select_thing" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="ash2" type="CPUParticles2D" parent="."]
+position = Vector2(-14, 1163)
+amount = 20
+lifetime = 15.0
+preprocess = 15.0
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(800, 500)
+gravity = Vector2(50, -27)
+orbit_velocity_max = 0.03
+radial_accel_max = 1.0
+angle_max = 353.6
+scale_amount_max = 4.0
+color_ramp = SubResource("Gradient_8b1go")
+
+[node name="ash3" type="CPUParticles2D" parent="."]
+position = Vector2(145, 1163)
+amount = 20
+lifetime = 15.0
+preprocess = 15.0
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(800, 500)
+gravity = Vector2(50, -27)
+orbit_velocity_max = 0.03
+radial_accel_max = 1.0
+angle_max = 353.6
+scale_amount_max = 2.0
+color = Color(1, 1, 1, 0.611765)
+color_ramp = SubResource("Gradient_jp6li")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1280.9999, 611)
+scale = Vector2(1.9812021, 1.9550211)
+texture = ExtResource("1_51rp6")
