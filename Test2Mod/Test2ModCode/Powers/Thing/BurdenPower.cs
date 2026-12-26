@@ -31,12 +31,15 @@ namespace Test2Mod.Test2ModCode.Powers
 
         public override PowerStackType StackType => PowerStackType.Counter;
 
-        public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
+        public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
         {
-            if (player == base.Owner.Player)
+            foreach (Creature player in participants)
             {
-                Flash();
-                await CreatureCmd.Damage(choiceContext, base.Owner, base.Amount, ValueProp.Unpowered, base.Owner);
+                if (player == base.Owner)
+                {
+                    Flash();
+                    await CreatureCmd.Damage(choiceContext, base.Owner, base.Amount, ValueProp.Unpowered, base.Owner);
+                }
             }
         }
     }
