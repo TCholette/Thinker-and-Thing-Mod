@@ -114,7 +114,7 @@
   "TEST2MOD-STONE_COLD.description": "Gain an additional {Block:diff()} [gold]Block[/gold] from Defend cards. Add an [gold]Ultimate Defend[/gold] to your hand.",
   "TEST2MOD-STONE_COLD.title": "Stone Cold",
 
-  "TEST2MOD-BURDEN.description": "At the end of your turn, take {BurdenPower:diff()} damage and give {ProtectedPower:diff()} [gold]Block[/block] to an ally",
+  "TEST2MOD-BURDEN.description": "At the end of your turn, take {BurdenPower:diff()} damage and give {ProtectedPower:diff()} [gold]Block[/gold] to an ally",
   "TEST2MOD-BURDEN.title": "Burden",
 
 
