@@ -47,7 +47,6 @@ namespace Test2Mod.Test2ModCode.Cards
             foreach (Scrap item in list.Take(num))
             {
                 await CardCmd.Exhaust(new ThrowingPlayerChoiceContext(), item);
-                await PowerCmd.Apply<BatteryPower>(new ThrowingPlayerChoiceContext(), base.Owner.Creature, base.DynamicVars["BatteryPower"].BaseValue, base.Owner.Creature, this);
             }
 
             await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue)
