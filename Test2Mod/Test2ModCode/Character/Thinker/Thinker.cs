@@ -40,6 +40,7 @@ public class Thinker : PlaceholderCharacterModel
             ModelDb.Card<DefendThinker>(),
             ModelDb.Card<DefendThinker>(),
             ModelDb.Card<DefendThinker>(),
+            ModelDb.Card<DefendThinker>(),
             ModelDb.Card<BatteryPunch>(),
             ModelDb.Card<Annoy>()
         ];

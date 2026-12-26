@@ -16,7 +16,7 @@ using Test2Mod.Test2ModCode.Powers;
 namespace Test2Mod.Test2ModCode.Cards
 {
 [Pool(typeof(ThinkerCardPool))]
-    public class MaximumSpeed() : ThingCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+    public class MaximumSpeed() : ThinkerCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Contraption>()];
         protected override IEnumerable<DynamicVar> CanonicalVars => [

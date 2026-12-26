@@ -23,11 +23,6 @@ namespace Test2Mod.Test2ModCode.Cards
             if (base.Owner.Creature.GetPower<EnginePower>() is EnginePower engine)
             {
                 await engine.Trigger();
-
-                if (base.IsUpgraded)
-                {
-                    await engine.Trigger();
-                }
             }
         }
     }

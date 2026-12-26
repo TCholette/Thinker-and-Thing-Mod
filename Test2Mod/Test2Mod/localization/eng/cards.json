@@ -92,6 +92,9 @@
   "TEST2MOD-LATE_DEFEND.title": "Late Defend",
 
 
+  "TEST2MOD-LIEUTENANT.description": "Trigger an ally's [gold]Engine[/gold]{IfUpgraded:show:twice}.",
+  "TEST2MOD-LIEUTENANT.title": "Lieutenant",
+
 
 
 
@@ -111,6 +114,8 @@
   "TEST2MOD-STONE_COLD.description": "Gain an additional {Block:diff()} [gold]Block[/gold] from Defend cards. Add an [gold]Ultimate Defend[/gold] to your hand.",
   "TEST2MOD-STONE_COLD.title": "Stone Cold",
 
+  "TEST2MOD-BURDEN.description": "At the end of your turn, take {Damage:diff()} damage and give {Block:diff()} [gold]Block[/block] to an ally",
+  "TEST2MOD-BURDEN.title": "Burden",
 
 
 

@@ -26,8 +26,6 @@ namespace Test2Mod.Test2ModCode.Cards
 
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
-            ArgumentNullException.ThrowIfNull(cardPlay.Target);
-
             List<Scrap> list = PileType.Hand.GetPile(base.Owner).Cards.OfType<Scrap>().ToList();
             if (list.Count < base.DynamicVars.Cards.BaseValue)
             {

@@ -16,7 +16,7 @@ using Test2Mod.Test2ModCode.Powers;
 namespace Test2Mod.Test2ModCode.Cards
 {
     [Pool(typeof(ThinkerCardPool))]
-    public class ElectricEngine() : ThingCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+    public class ElectricEngine() : ThinkerCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<BatteryPower>(), HoverTipFactory.FromCard<Contraption>()];
         protected override IEnumerable<DynamicVar> CanonicalVars => [

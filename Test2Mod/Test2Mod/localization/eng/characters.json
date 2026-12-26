@@ -13,6 +13,7 @@
   "TEST2MOD-THING.pronounSubject": "it",
   "TEST2MOD-THING.title": "The Thing",
   "TEST2MOD-THING.titleObject": "The Thing",
+  "TEST2MOD-THING.shortTitle": "ShortTitleThing",
 
 
   "TEST2MOD-THINKER.aromaPrinciple": "Thinker Lore",
@@ -28,5 +29,6 @@
   "TEST2MOD-THINKER.pronounPossessive": "his",
   "TEST2MOD-THINKER.pronounSubject": "he",
   "TEST2MOD-THINKER.title": "The Thinker",
-  "TEST2MOD-THINKER.titleObject": "The Thinker"
+  "TEST2MOD-THINKER.titleObject": "The Thinker",
+  "TEST2MOD-THINKER.shortTitle": "ShortTitleThinker"
 }

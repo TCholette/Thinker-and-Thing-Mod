@@ -23,6 +23,13 @@
   "TEST2MOD-STONE_COLD_POWER.smartDescription": "Gain an additional {Amount} [gold]Block[/gold] from Defend cards.",
   "TEST2MOD-STONE_COLD_POWER.title": "Stone Cold",
 
+  "TEST2MOD-BURDEN_POWER.description": "At the end of your turn, take {Amount} damage.",
+  "TEST2MOD-BURDEN_POWER.smartDescription": "At the end of your turn, take {Amount} damage.",
+  "TEST2MOD-BURDEN_POWER.title": "Burden",
+
+  "TEST2MOD-PROTECTED_POWER.description": "At the end of your turn, gain {Amount} [gold]Block[/gold].",
+  "TEST2MOD-PROTECTED_POWER.smartDescription": "At the end of your turn, gain {Amount} [gold]Block[/gold].",
+  "TEST2MOD-PROTECTED_POWER.title": "Protected",
 
 
 

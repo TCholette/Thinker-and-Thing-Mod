@@ -12,7 +12,7 @@ using Test2Mod.Test2ModCode.Powers;
 namespace Test2Mod.Test2ModCode.Cards
 {
 [Pool(typeof(ThinkerCardPool))]
-    public class GeniusForm() : ThingCard(3, CardType.Power, CardRarity.Rare, TargetType.Self)
+    public class GeniusForm() : ThinkerCard(3, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
         public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
