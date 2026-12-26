@@ -37,12 +37,6 @@ namespace Test2Mod.Test2ModCode.Cards
             int num = base.DynamicVars.Cards.IntValue;
             num = Math.Min(num, list.Count);
 
-            foreach (Scrap item in list.Take(num))
-            {
-                await CardCmd.Exhaust(new ThrowingPlayerChoiceContext(), item);
-                await PowerCmd.Apply<BatteryPower>(new ThrowingPlayerChoiceContext(), base.Owner.Creature, base.DynamicVars["BatteryPower"].BaseValue, base.Owner.Creature, this);
-            }
-
             await CreatureCmd.GainBlock(this.Owner.Creature, this.DynamicVars.Block, cardPlay);
         }
     }
