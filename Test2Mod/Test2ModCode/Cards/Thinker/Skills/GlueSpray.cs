@@ -22,7 +22,7 @@ namespace Test2Mod.Test2ModCode.Cards
         {
             ArgumentNullException.ThrowIfNull(cardPlay.Target);
 
-            await PowerCmd.Apply<TauntPower>(choiceContext, cardPlay.Target, base.DynamicVars["WeakPower"].BaseValue, this.Owner.Creature, this);
+            await PowerCmd.Apply<WeakPower>(choiceContext, cardPlay.Target, base.DynamicVars["WeakPower"].BaseValue, this.Owner.Creature, this);
             await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
         }
     }

@@ -24,7 +24,8 @@ namespace Test2Mod.Test2ModCode.Cards
     {
         protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<TauntPower>()];
         protected override IEnumerable<DynamicVar> CanonicalVars => [
-            new DamageVar(9, ValueProp.Move)
+            new DamageVar(9, ValueProp.Move),
+            new HitCountVar(2),
         ];
         protected override void OnUpgrade() => this.DynamicVars.Damage.UpgradeValueBy(2);
 
