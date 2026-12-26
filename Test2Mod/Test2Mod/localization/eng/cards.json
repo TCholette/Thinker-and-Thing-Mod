@@ -92,7 +92,7 @@
   "TEST2MOD-LATE_DEFEND.title": "Late Defend",
 
 
-  "TEST2MOD-LIEUTENANT.description": "Trigger an ally's [gold]Engine[/gold]{IfUpgraded:show:twice}.",
+  "TEST2MOD-LIEUTENANT.description": "Trigger an ally's [gold]Engine[/gold]{IfUpgraded:show: twice}.",
   "TEST2MOD-LIEUTENANT.title": "Lieutenant",
 
 

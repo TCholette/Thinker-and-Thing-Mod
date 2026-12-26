@@ -25,9 +25,12 @@ namespace Test2Mod.Test2ModCode.Cards
             ];
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
+            ArgumentNullException.ThrowIfNull(cardPlay.Target);
+
             await CreatureCmd.TriggerAnim(base.Owner.Creature, "PowerUp", base.Owner.Character.PowerUpAnimDelay);
 
-            await PowerCmd.Apply<ElectricEnginePower>(choiceContext, base.Owner.Creature, base.DynamicVars["BatteryPower"].BaseValue, cardPlay.Target, this);
+            await PowerCmd.Apply<BurdenPower>(choiceContext, base.Owner.Creature, base.DynamicVars["BurdenPower"].BaseValue, base.Owner.Creature, this);
+            await PowerCmd.Apply<ProtectedPower>(choiceContext, cardPlay.Target, base.DynamicVars["ProtectedPower"].BaseValue, base.Owner.Creature, this);
         }
 
         protected override void OnUpgrade()
