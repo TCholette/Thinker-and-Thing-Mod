@@ -37,6 +37,11 @@ namespace Test2Mod.Test2ModCode.Cards
             int num = base.DynamicVars.Cards.IntValue;
             num = Math.Min(num, list.Count);
 
+            foreach (Scrap item in list.Take(num))
+            {
+                await CardCmd.Exhaust(new ThrowingPlayerChoiceContext(), item);
+            }
+
             await CreatureCmd.GainBlock(this.Owner.Creature, this.DynamicVars.Block, cardPlay);
         }
     }
